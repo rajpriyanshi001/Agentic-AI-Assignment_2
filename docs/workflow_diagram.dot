@@ -1,0 +1,53 @@
+// Workflow diagram - Study Material & Quiz Generator (Priyanshi Raj)
+// Render: dot -Tpng docs/workflow_diagram.dot -o docs/workflow_diagram.png
+digraph G {
+  rankdir=TB; newrank=true; fontname="Helvetica"; nodesep=0.35; ranksep=0.45;
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, fillcolor="#ffffff", color="#5c677d"];
+  edge [fontname="Helvetica", fontsize=9, color="#5c677d"];
+  label="Study Material & Quiz Generator - multi-agent workflow (Priyanshi Raj)"; labelloc=t; fontsize=16;
+
+  teacher  [label="Teacher\n(web UI)", shape=ellipse, fillcolor="#fff3bf"];
+  upload   [label="Upload course material\n(.pdf / .md / .txt)", fillcolor="#fff3bf"];
+
+  subgraph cluster_n8n { label="n8n workflow"; style="rounded,dashed"; color="#e8590c"; fontcolor="#e8590c";
+    n8nstart [label="Webhook\n/study-pack/start", fillcolor="#ffe8cc"];
+    n8ncall  [label="HTTP Request\nPOST /api/generate", fillcolor="#ffe8cc"];
+    n8nappr  [label="Webhook\n/study-pack/approved", fillcolor="#ffe8cc"];
+    n8nstore [label="Validate approval ->\nConvert to JSON -> Save file", fillcolor="#ffe8cc"];
+    n8nmail  [label="Send Email\n(SMTP) to teacher", fillcolor="#ffe8cc"];
+  }
+
+  subgraph cluster_backend { label="FastAPI backend (port 8000)"; style="rounded"; color="#3b5bdb"; fontcolor="#3b5bdb";
+    rag      [label="RAG index\n(chunks + BM25,\ncitation ids doc#cN)", shape=cylinder, fillcolor="#e7f5ff"];
+    coord    [label="Coordinator\n(plan, conflict rules,\napproval gate)", fillcolor="#dbe4ff"];
+    analyst  [label="Content Analyst\ncited study notes", fillcolor="#edf2ff"];
+    creator  [label="Quiz Creator\nMCQs; revise / defend", fillcolor="#edf2ff"];
+    reviewer [label="Accuracy Reviewer\nLLM judge + grounding score", fillcolor="#edf2ff"];
+    gate     [label="HUMAN GATE\nawaiting_approval", shape=diamond, fillcolor="#fff3bf"];
+    final    [label="Final pack\n(approved JSON)", fillcolor="#d3f9d8"];
+  }
+
+  subgraph cluster_a2a { label="Separate process (port 8001)"; style="rounded"; color="#2b8a3e"; fontcolor="#2b8a3e";
+    spec [label="Pedagogy Specialist\nA2A agent (JSON-RPC)\nBloom level + difficulty", fillcolor="#d3f9d8"];
+  }
+
+  teacher -> upload [label="upload"];
+  upload -> rag [label="index"];
+  teacher -> n8nstart [label="1. Start"];
+  n8nstart -> n8ncall;
+  n8ncall -> coord [label="2. initiate run"];
+  coord -> analyst [label="3"];
+  analyst -> rag [dir=both, style=dashed, label="retrieve"];
+  analyst -> reviewer [label="4. notes check"];
+  coord -> creator [label="5. draft quiz"];
+  creator -> reviewer [dir=both, label="6. review loop: unsupported ->\nrevise or defend (max 2 rounds)", color="#c92a2a", fontcolor="#c92a2a"];
+  reviewer -> rag [dir=both, style=dashed, label="evidence"];
+  coord -> spec [dir=both, xlabel="7. A2A message/send ->\n<- Task + ratings", color="#2b8a3e", fontcolor="#2b8a3e"];
+  coord -> gate [label="8"];
+  gate -> teacher [label="review", style=dashed];
+  gate -> creator [label="reject + feedback\n-> new version", color="#c92a2a", fontcolor="#c92a2a"];
+  gate -> final [label="approve", color="#2b8a3e", fontcolor="#2b8a3e"];
+  final -> n8nappr [label="9. POST pack"];
+  n8nappr -> n8nstore -> n8nmail;
+  n8nmail -> teacher [label="10. email received", style=dashed];
+}

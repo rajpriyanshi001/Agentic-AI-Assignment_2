@@ -1,0 +1,271 @@
+{
+  "name": "Study Pack Generator - initiate + store approved (Priyanshi Raj)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Study Pack Generator (Priyanshi Raj)\n**Flow A** - teacher/UI calls `/webhook/study-pack/start`; n8n starts the agent pipeline in the backend.\n**Flow B** - after the TEACHER APPROVES in the web UI, the backend posts the pack to `/webhook/study-pack/approved`; n8n stores it as a JSON file and emails the teacher.\n\nSet your SMTP credential on *Email Teacher* before activating.",
+        "height": 220,
+        "width": 520
+      },
+      "id": "fe09a603-af91-5058-9ebd-9555aca4dfce",
+      "name": "Note",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -80,
+        -260
+      ]
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "study-pack/start",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "8af7a0a7-e3f2-57a0-953c-dc97761994e3",
+      "name": "Start Generation (Webhook)",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "93219669-1696-50f9-8225-14bac58599f0"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $json.body.backend_url }}/api/generate",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-Shared-Secret",
+              "value": "={{ $json.body.secret }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ topic: $json.body.topic || '', num_questions: $json.body.num_questions || 6, docs: $json.body.docs || [], inject_unsupported: !!$json.body.inject_unsupported }) }}",
+        "options": {
+          "timeout": 30000
+        }
+      },
+      "id": "053d34e5-e47a-5961-9ebb-62665008d03b",
+      "name": "Call Agent Backend",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ ok: true, initiated_by: 'n8n', run_id: $json.run_id, status: $json.status, message: 'Agents are working. Review and approve in the teacher UI.' }) }}",
+        "options": {}
+      },
+      "id": "2f8966d4-3690-596a-9662-575701b4581a",
+      "name": "Respond: Run Started",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        480,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "study-pack/approved",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "ee587bec-8689-526b-b7f4-6df7c957f4ce",
+      "name": "Approved Pack (Webhook)",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        300
+      ],
+      "webhookId": "4e37c04f-2fca-5b0b-a0f4-00086f79fec2"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Only teacher-approved packs may be stored.\nconst b = $input.first().json.body || {};\nconst pack = b.pack;\nif (!pack || pack.status !== 'approved' || !pack.approved_by) {\n  throw new Error('Rejected: payload is not a teacher-approved study pack');\n}\nreturn [{ json: { ...pack, stored_at: new Date().toISOString(), stored_by: 'n8n' } }];"
+      },
+      "id": "0c5351da-e486-5bf7-9d62-e17ee3d24e71",
+      "name": "Prepare Record",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "toJson",
+        "mode": "each",
+        "options": {
+          "fileName": "={{ $json.run_id }}-v{{ $json.version }}.json"
+        }
+      },
+      "id": "ad6f2e8f-94cd-5383-93d6-abdb83235468",
+      "name": "Convert to JSON File",
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        480,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "write",
+        "fileName": "=/home/node/.n8n-files/approved/{{ $('Prepare Record').item.json.run_id }}-v{{ $('Prepare Record').item.json.version }}.json",
+        "dataPropertyName": "data",
+        "options": {}
+      },
+      "id": "b87a9899-e5c5-5686-b455-caf635ff6dc0",
+      "name": "Save Approved Pack",
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1,
+      "position": [
+        720,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "={{ $('Approved Pack (Webhook)').item.json.body.from_email }}",
+        "toEmail": "={{ $('Approved Pack (Webhook)').item.json.body.teacher_email }}",
+        "subject": "={{ $('Approved Pack (Webhook)').item.json.body.subject }}",
+        "emailFormat": "html",
+        "html": "={{ $('Approved Pack (Webhook)').item.json.body.email_html }}",
+        "options": {}
+      },
+      "id": "25e3e78a-b94f-5336-878d-23f1e9deae1d",
+      "name": "Email Teacher",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        960,
+        300
+      ],
+      "credentials": {
+        "smtp": {
+          "id": "REPLACE_WITH_YOUR_SMTP_CREDENTIAL",
+          "name": "SMTP account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ stored: true, file: '/home/node/.n8n-files/approved/' + $('Prepare Record').item.json.run_id + '-v' + $('Prepare Record').item.json.version + '.json', stored_at: $('Prepare Record').item.json.stored_at, email_sent_to: $('Approved Pack (Webhook)').item.json.body.teacher_email }) }}",
+        "options": {}
+      },
+      "id": "ada4a44f-8ba1-5331-b244-fe3ea7716df7",
+      "name": "Respond: Stored",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        1200,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Start Generation (Webhook)": {
+      "main": [
+        [
+          {
+            "node": "Call Agent Backend",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Call Agent Backend": {
+      "main": [
+        [
+          {
+            "node": "Respond: Run Started",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Approved Pack (Webhook)": {
+      "main": [
+        [
+          {
+            "node": "Prepare Record",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare Record": {
+      "main": [
+        [
+          {
+            "node": "Convert to JSON File",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Convert to JSON File": {
+      "main": [
+        [
+          {
+            "node": "Save Approved Pack",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Save Approved Pack": {
+      "main": [
+        [
+          {
+            "node": "Email Teacher",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Email Teacher": {
+      "main": [
+        [
+          {
+            "node": "Respond: Stored",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "active": false,
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}

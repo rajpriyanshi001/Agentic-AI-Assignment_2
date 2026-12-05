@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study Material & Quiz Generator - Teacher Console</title>
+<style>
+  :root { --bg:#f6f7fb; --card:#fff; --ink:#1d2433; --muted:#6b7385; --line:#e3e6ee; --brand:#3b5bdb; --ok:#2b8a3e; --warn:#e67700; --bad:#c92a2a; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.5 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:#1d2433; color:#fff; padding:14px 24px; display:flex; align-items:center; gap:16px; flex-wrap:wrap; }
+  header h1 { font-size:18px; margin:0; }
+  header .by { color:#aab3c5; font-size:12px; }
+  .pill { display:inline-block; padding:2px 8px; border-radius:999px; font-size:12px; background:#eef1f8; color:var(--ink); margin:2px 4px 2px 0; }
+  header .pill { background:#2c354a; color:#dfe5f2; }
+  .pill.ok { background:#d3f9d8; color:#1b5e20; } .pill.bad { background:#ffe3e3; color:#8a1c1c; } .pill.warn { background:#fff3bf; color:#7a4a00; }
+  main { display:grid; grid-template-columns: 340px minmax(0, 1fr); gap:16px; padding:16px 24px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin-bottom:16px; }
+  .card h2 { font-size:15px; margin:0 0 10px; }
+  label { display:block; font-size:12px; color:var(--muted); margin:8px 0 3px; }
+  input[type=text], input[type=number], textarea { width:100%; padding:7px 9px; border:1px solid var(--line); border-radius:6px; font:inherit; }
+  textarea { min-height:60px; }
+  button { font:inherit; padding:7px 12px; border-radius:6px; border:1px solid var(--line); background:#fff; cursor:pointer; }
+  button.primary { background:var(--brand); color:#fff; border-color:var(--brand); }
+  button.ok { background:var(--ok); color:#fff; border-color:var(--ok); }
+  button.bad { background:var(--bad); color:#fff; border-color:var(--bad); }
+  button:disabled { opacity:.5; cursor:not-allowed; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .muted { color:var(--muted); font-size:12px; }
+  .runs div { padding:7px 8px; border-radius:6px; cursor:pointer; border:1px solid transparent; }
+  .runs div:hover { background:#f0f3fa; } .runs div.active { border-color:var(--brand); background:#eef2ff; }
+  .tabs { display:flex; gap:4px; border-bottom:1px solid var(--line); margin-bottom:12px; flex-wrap:wrap; }
+  .tabs button { border:none; border-bottom:2px solid transparent; border-radius:0; background:none; padding:8px 10px; }
+  .tabs button.active { border-bottom-color:var(--brand); color:var(--brand); font-weight:600; }
+  .q { border:1px solid var(--line); border-radius:8px; padding:10px 12px; margin-bottom:10px; }
+  .q ol { margin:6px 0 6px 18px; padding:0; } .q li.correct { font-weight:600; color:var(--ok); }
+  .cite { display:inline-block; font-size:11px; background:#e7f5ff; color:#1864ab; padding:1px 6px; border-radius:4px; margin:0 2px; cursor:pointer; }
+  .trace { font-family: ui-monospace, Menlo, monospace; font-size:12px; }
+  .trace div { padding:4px 0; border-bottom:1px dashed var(--line); }
+  .trace b { color:var(--brand); }
+  pre { background:#0f1420; color:#d6deeb; padding:10px; border-radius:8px; overflow:auto; max-height:420px; font-size:12px; }
+  table { border-collapse:collapse; width:100%; font-size:13px; } td, th { border:1px solid var(--line); padding:5px 7px; text-align:left; vertical-align:top; }
+  .banner, #detail p { overflow-wrap:anywhere; }
+  .banner { padding:10px 12px; border-radius:8px; margin-bottom:12px; }
+  .banner.wait { background:#fff3bf; } .banner.done { background:#d3f9d8; } .banner.fail { background:#ffe3e3; } .banner.busy { background:#e7f5ff; }
+  #modal { position:fixed; inset:0; background:rgba(0,0,0,.4); display:none; align-items:center; justify-content:center; }
+  #modal .box { background:#fff; max-width:640px; width:90%; border-radius:10px; padding:16px; max-height:80vh; overflow:auto; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <div><h1>Study Material &amp; Quiz Generator</h1><div class="by">Multi-agent teacher console - Agentic AI Assignment 2 - Priyanshi Raj</div></div>
+  <div id="health"></div>
+</header>
+<main>
+  <section>
+    <div class="card">
+      <h2>1. Course material (RAG)</h2>
+      <div id="docs" class="muted">loading...</div>
+      <label>Upload .pdf / .txt / .md</label>
+      <input type="file" id="files" multiple accept=".pdf,.txt,.md">
+      <div class="row" style="margin-top:8px"><button onclick="upload()">Upload &amp; index</button><button onclick="loadSamples()">Load sample docs</button></div>
+    </div>
+    <div class="card">
+      <h2>2. Start generation</h2>
+      <label>Topic (blank = whole material)</label><input type="text" id="topic" placeholder="e.g. photosynthesis">
+      <label>Number of questions</label><input type="number" id="numq" value="6" min="1" max="20">
+      <label>Use only these documents (none ticked = all)</label><div id="docpick"></div>
+      <label><input type="checkbox" id="inject"> Inject one off-material question (demo: proves the reviewer catches it)</label>
+      <div class="row" style="margin-top:10px">
+        <button class="primary" onclick="start(true)">Start via n8n</button>
+        <button onclick="start(false)" title="Developer shortcut when n8n is not running">Start directly</button>
+      </div>
+      <div id="startmsg" class="muted" style="margin-top:6px"></div>
+    </div>
+    <div class="card"><h2>3. Runs</h2><div id="runs" class="runs muted">none yet</div></div>
+  </section>
+  <section>
+    <div class="card" id="detail"><h2>Select or start a run</h2><p class="muted">Each run: Content Analyst writes cited notes, Accuracy Reviewer checks them, Quiz Creator writes questions, the reviewer challenges unsupported ones, the Pedagogy Specialist is consulted over A2A, and then the run waits for <b>your approval</b>.</p></div>
+  </section>
+</main>
+<div id="modal" onclick="this.style.display='none'"><div class="box" onclick="event.stopPropagation()"><div id="modalbody"></div><div style="text-align:right;margin-top:10px"><button onclick="document.getElementById('modal').style.display='none'">Close</button></div></div></div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let current = null, currentTab = 'approval', docsCache = [];
+
+async function api(path, opts = {}) {
+  const r = await fetch(path, { headers: { 'Content-Type': 'application/json' }, ...opts });
+  const body = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(body.detail || r.statusText);
+  return body;
+}
+const cites = (ids) => (ids || []).map(id => `<span class="cite" onclick="showChunk('${esc(id)}')">${esc(id)}</span>`).join('');
+
+async function showChunk(id) {
+  try {
+    const c = await api('/api/chunks/' + encodeURIComponent(id));
+    $('modalbody').innerHTML = `<h3>Source: ${esc(c.id)}</h3><p class="muted">${esc(c.doc)}${c.page ? ', page ' + c.page : ''}</p><p>${esc(c.text)}</p>`;
+  } catch (e) { $('modalbody').innerHTML = `<p>Chunk ${esc(id)} not found (${esc(e.message)})</p>`; }
+  $('modal').style.display = 'flex';
+}
+
+async function loadHealth() {
+  const h = await api('/api/health');
+  docsCache = h.documents;
+  $('health').innerHTML = `<span class="pill">LLM: ${esc(h.llm_mode)}</span>
+    <span class="pill ${h.a2a_specialist.reachable ? 'ok' : 'bad'}">A2A specialist: ${h.a2a_specialist.reachable ? 'online' : 'offline'}</span>
+    <span class="pill">${h.chunks} chunks indexed</span><span class="pill">teacher: ${esc(h.teacher_email)}</span>`;
+  $('docs').innerHTML = h.documents.length ? h.documents.map(d => `<div>${esc(d.name)} <span class="muted">(${d.chunks} chunks)</span> <a href="#" onclick="delDoc('${esc(d.name)}');return false" class="muted">remove</a></div>`).join('') : 'No documents yet.';
+  $('docpick').innerHTML = h.documents.map(d => `<label style="color:var(--ink)"><input type="checkbox" class="docchk" value="${esc(d.name)}"> ${esc(d.name)}</label>`).join('');
+}
+async function upload() {
+  const f = $('files').files; if (!f.length) return alert('Choose files first');
+  const fd = new FormData(); for (const x of f) fd.append('files', x);
+  const r = await fetch('/api/documents', { method: 'POST', body: fd });
+  if (!r.ok) alert((await r.json()).detail); loadHealth();
+}
+async function loadSamples() { await api('/api/documents/load-samples', { method: 'POST' }); loadHealth(); }
+async function delDoc(n) { if (confirm('Remove ' + n + '?')) { await api('/api/documents/' + encodeURIComponent(n), { method: 'DELETE' }); loadHealth(); } }
+
+async function start(viaN8n) {
+  const body = { topic: $('topic').value, num_questions: +$('numq').value, inject_unsupported: $('inject').checked,
+                 docs: [...document.querySelectorAll('.docchk:checked')].map(x => x.value) };
+  $('startmsg').textContent = viaN8n ? 'Asking n8n to start the run...' : 'Starting...';
+  try {
+    const r = await api(viaN8n ? '/api/start' : '/api/runs/direct', { method: 'POST', body: JSON.stringify(body) });
+    const id = viaN8n ? r.n8n_response.run_id : r.run_id;
+    $('startmsg').textContent = viaN8n ? `n8n started ${id}` : `Started ${id} (direct, without n8n)`;
+    location.hash = id; loadRuns();
+  } catch (e) { $('startmsg').innerHTML = `<span style="color:var(--bad)">${esc(e.message)}</span>`; }
+}
+
+const statusPill = (s) => `<span class="pill ${s === 'finalized' || s === 'approved' ? 'ok' : s === 'failed' || s === 'rejected' ? 'bad' : s === 'awaiting_approval' ? 'warn' : ''}">${esc(s)}</span>`;
+async function loadRuns() {
+  const runs = await api('/api/runs');
+  $('runs').innerHTML = runs.length ? runs.map(r => `<div class="${r.id === location.hash.slice(1) ? 'active' : ''}" onclick="location.hash='${r.id}'">
+      <b>${esc(r.id)}</b> ${statusPill(r.status)} v${r.version}<br><span class="muted">${esc(r.params.topic || 'whole material')} - by ${esc(r.initiated_by)} - ${esc(r.created_at)}</span></div>`).join('') : 'none yet';
+}
+
+function banner(r) {
+  const s = r.status;
+  if (s === 'awaiting_approval') return `<div class="banner wait"><b>Waiting for teacher approval.</b> Nothing is final until you approve. Review the notes, quiz and conflicts, then decide below.</div>`;
+  if (s === 'finalized') return `<div class="banner done"><b>Approved and finalized.</b> n8n stored the pack and emailed the teacher. ${esc(JSON.stringify(r.n8n.approved_delivery?.response || {}))}</div>`;
+  if (s === 'approved') return `<div class="banner fail"><b>Approved and saved locally, but n8n delivery failed:</b> ${esc(r.n8n.approved_delivery?.error || '')} <button onclick="retryN8n()">Retry n8n</button></div>`;
+  if (s === 'rejected') return `<div class="banner fail"><b>Rejected and discarded by the teacher.</b></div>`;
+  if (s === 'failed') return `<div class="banner fail"><b>Failed:</b> ${esc((r.errors.at(-1) || {}).error)}</div>`;
+  return `<div class="banner busy"><b>Agents working:</b> ${esc(s)}...</div>`;
+}
+
+function tabApproval(r) {
+  const waiting = r.status === 'awaiting_approval';
+  const decisions = r.teacher_decisions.map(d => `<tr><td>v${d.version}</td><td>${esc(d.decision)}${d.mode ? ' (' + esc(d.mode) + ')' : ''}</td><td>${esc(d.teacher)}</td><td>${esc(d.comments)}</td><td>${esc((d.question_ids || []).join(', '))}</td><td>${esc(d.ts)}</td></tr>`).join('');
+  return `<p><b>Topic:</b> ${esc(r.params.topic || 'whole material')} &nbsp; <b>Version:</b> ${r.version} &nbsp; <b>Initiated by:</b> ${esc(r.initiated_by)} &nbsp; <b>LLM:</b> ${esc(r.llm_mode)}</p>
+    <p>${r.questions.length} questions accepted - ${r.removed_questions.length} removed as unsupported - ${r.conflicts.length} conflicts resolved - A2A: ${r.a2a.length ? (r.a2a.at(-1).ok ? 'ok' : 'failed') : 'not yet'}</p>
+    ${(r.specialist_recommendations || []).length ? `<p class="muted">Pedagogy Specialist says: ${esc(r.specialist_recommendations.join(' '))}</p>` : ''}
+    ${waiting ? `<div class="card" style="background:#fffdf3">
+      <h2>Teacher decision</h2>
+      <label>Your name</label><input type="text" id="tname" value="${esc(localStorage.getItem('tname') || '')}" placeholder="e.g. Ms. Rao">
+      <label>Comments / feedback for the agents</label><textarea id="tcomm" placeholder="e.g. Q2 is ambiguous, ask about the stroma instead"></textarea>
+      <label>Questions to revise on rejection (none ticked = regenerate the whole quiz)</label>
+      <div>${r.questions.map(q => `<label style="display:inline;color:var(--ink);margin-right:10px"><input type="checkbox" class="qchk" value="${q.id}"> ${q.id}</label>`).join('')}</div>
+      <div class="row" style="margin-top:10px"><button class="ok" onclick="decide('approve')">Approve &amp; finalize</button>
+      <button class="bad" onclick="decide('revise')">Reject &amp; request revision</button><button onclick="decide('discard')">Reject &amp; discard</button></div></div>` : ''}
+    <h3>Decision history</h3>${decisions ? `<table><tr><th>Ver</th><th>Decision</th><th>Teacher</th><th>Comments</th><th>Questions</th><th>Time</th></tr>${decisions}</table>` : '<p class="muted">No decision yet.</p>'}`;
+}
+
+function tabNotes(r) {
+  const n = r.notes; if (!n) return '<p class="muted">Not ready yet.</p>';
+  return `<h3>${esc(n.title)}</h3><p>${esc(n.summary)}</p>
+    ${n.learning_objectives?.length ? `<b>Learning objectives</b><ul>${n.learning_objectives.map(o => `<li>${esc(o)}</li>`).join('')}</ul>` : ''}
+    <b>Key concepts</b><table>${n.key_concepts.map(k => `<tr><td><b>${esc(k.term)}</b></td><td>${esc(k.definition)} ${cites(k.citations)}</td></tr>`).join('')}</table>
+    ${n.sections.map(s => `<h4>${esc(s.heading)}</h4><ul>${s.points.map(p => `<li>${esc(p.text)} ${cites(p.citations)}</li>`).join('')}</ul>`).join('')}`;
+}
+
+function qCard(q, removed) {
+  const rv = q.review || {};
+  return `<div class="q"><b>${esc(q.id)}.</b> ${esc(q.question)}
+    <ol type="A">${q.options.map((o, i) => `<li class="${i === q.answer_index ? 'correct' : ''}">${esc(o)}</li>`).join('')}</ol>
+    <div class="muted">Explanation: ${esc(q.explanation)}</div>
+    <div>Sources: ${cites(q.citations) || '<span class="pill bad">none</span>'}
+      ${removed ? `<span class="pill bad">removed: ${esc(q.removed_reason)}</span>` : `<span class="pill ${rv.verdict === 'supported' ? 'ok' : 'warn'}">reviewer: ${esc(rv.verdict)} (grounding ${rv.grounding_score ?? '-'})</span>`}
+      ${q.difficulty ? `<span class="pill">difficulty: ${esc(q.difficulty)}</span>` : ''}${q.bloom_level ? `<span class="pill">Bloom: ${esc(q.bloom_level)}</span>` : ''}
+      ${q.proposed_difficulty && q.difficulty && q.proposed_difficulty !== q.difficulty ? `<span class="pill warn">creator said ${esc(q.proposed_difficulty)}</span>` : ''}
+      ${q.revision ? `<span class="pill warn">revised x${q.revision}</span>` : ''}${q.warning ? `<span class="pill bad">${esc(q.warning)}</span>` : ''}
+      ${(q.specialist?.flags || []).map(f => `<span class="pill warn">${esc(f)}</span>`).join('')}</div></div>`;
+}
+const tabQuiz = (r) => (r.questions.map(q => qCard(q, false)).join('') || '<p class="muted">Not ready yet.</p>') +
+  (r.removed_questions.length ? `<h3>Removed as unsupported</h3>${r.removed_questions.map(q => qCard(q, true)).join('')}` : '');
+
+function tabConflicts(r) {
+  if (!r.conflicts.length) return '<p class="muted">No conflicts (yet).</p>';
+  return r.conflicts.map(c => `<div class="q"><b>${esc(c.id)} - ${esc(c.type)}</b> <span class="pill">${esc((c.parties || []).join(' vs '))}</span> <span class="pill ok">${esc(c.outcome || '')}</span>
+    ${c.question_id ? `<div>Question: ${esc(c.question_id)}</div>` : ''}${c.summary ? `<div>${esc(c.summary)}</div>` : ''}
+    ${(c.rounds || []).map(x => `<div style="margin:6px 0;padding-left:10px;border-left:3px solid var(--line)"><b>Round ${x.round}</b><br>Accuracy Reviewer: ${esc(x['Accuracy Reviewer'])}<br>Quiz Creator: ${esc(x['Quiz Creator'])}<br><span class="muted">before: ${esc(x.question_before)}<br>after: ${esc(x.question_after)}</span></div>`).join('')}
+    ${c.details ? `<pre>${esc(JSON.stringify(c.details, null, 2))}</pre>` : ''}
+    <div><b>Rule:</b> ${esc(c.rule)}</div><div><b>Resolution:</b> ${esc(c.resolution)}</div></div>`).join('');
+}
+const tabA2A = (r) => r.a2a.length ? r.a2a.map(x => x.ok ? `<p><b>${esc(x.agent)}</b> at <code>${esc(x.endpoint)}</code> - ${esc(x.ts)}<br>${esc(x.summary)}</p>
+    <b>JSON-RPC request (message/send)</b><pre>${esc(JSON.stringify(x.request, null, 2))}</pre><b>JSON-RPC response (Task + artifact)</b><pre>${esc(JSON.stringify(x.response, null, 2))}</pre>`
+    : `<p class="banner fail">A2A call failed: ${esc(x.error)}</p>`).join('<hr>') : '<p class="muted">Not called yet.</p>';
+const tabTrace = (r) => `<div class="trace">${r.trace.map(t => `<div><span class="muted">${esc(t.ts.slice(11, 19))}</span> <b>${esc(t.from)}</b> -> ${esc(t.to)} [${esc(t.type)}]: ${esc(t.content)}</div>`).join('')}</div>`;
+const tabJson = (r) => `<pre>${esc(JSON.stringify(r.final || r, null, 2))}</pre>`;
+
+const TABS = { approval: ['Approval', tabApproval], notes: ['Study notes', tabNotes], quiz: ['Quiz', tabQuiz], conflicts: ['Conflicts', tabConflicts],
+               a2a: ['A2A exchange', tabA2A], trace: ['Agent trace', tabTrace], json: ['Raw JSON', tabJson] };
+
+async function loadRun() {
+  const id = location.hash.slice(1); if (!id) return;
+  let r; try { r = await api('/api/runs/' + id); } catch { return; }
+  const editing = document.activeElement && ['tcomm', 'tname'].includes(document.activeElement.id);
+  if (editing) return;  // don't wipe what the teacher is typing
+  current = r;
+  $('detail').innerHTML = `<h2>${esc(r.id)} ${statusPill(r.status)}</h2>${banner(r)}
+    <div class="tabs">${Object.entries(TABS).map(([k, [label]]) => `<button class="${k === currentTab ? 'active' : ''}" onclick="currentTab='${k}';loadRun()">${label}</button>`).join('')}</div>
+    <div>${TABS[currentTab][1](r)}</div>`;
+}
+
+async function decide(kind) {
+  const teacher = $('tname').value.trim(); const comments = $('tcomm').value.trim();
+  if (!teacher) return alert('Please enter your name');
+  localStorage.setItem('tname', teacher);
+  if (kind !== 'approve' && !comments) return alert('Please write feedback so the agents know what to change');
+  const body = { teacher, comments, mode: kind === 'discard' ? 'discard' : 'revise', question_ids: [...document.querySelectorAll('.qchk:checked')].map(x => x.value) };
+  try {
+    await api(`/api/runs/${current.id}/${kind === 'approve' ? 'approve' : 'reject'}`, { method: 'POST', body: JSON.stringify(body) });
+  } catch (e) { alert(e.message); }
+  document.activeElement.blur(); loadRun(); loadRuns();
+}
+async function retryN8n() { try { await api(`/api/runs/${current.id}/retry-n8n`, { method: 'POST' }); } catch (e) { alert(e.message); } loadRun(); }
+
+window.addEventListener('hashchange', () => { currentTab = 'approval'; loadRun(); loadRuns(); });
+loadHealth(); loadRuns(); loadRun();
+setInterval(() => { loadRun(); loadRuns(); }, 2500);
+setInterval(loadHealth, 15000);
+</script>
+</body>
+</html>

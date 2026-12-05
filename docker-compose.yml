@@ -1,0 +1,24 @@
+# n8n for the Study Material & Quiz Generator (Priyanshi Raj)
+# Start:  docker compose up -d      UI: http://localhost:5678
+services:
+  n8n:
+    image: docker.n8n.io/n8nio/n8n:latest
+    container_name: studypack-n8n
+    ports:
+      - "5678:5678"
+    environment:
+      - GENERIC_TIMEZONE=Asia/Kolkata
+      - TZ=Asia/Kolkata
+      - N8N_SECURE_COOKIE=false
+      # the "Save Approved Pack" node writes here
+      - N8N_RESTRICT_FILE_ACCESS_TO=/home/node/.n8n-files
+    extra_hosts:
+      # lets n8n call the Python backend running on your computer (works on Mac, Windows and Linux)
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - n8n_data:/home/node/.n8n
+      # approved study packs appear on your computer in ./n8n/approved_output
+      - ./n8n/approved_output:/home/node/.n8n-files/approved
+
+volumes:
+  n8n_data:

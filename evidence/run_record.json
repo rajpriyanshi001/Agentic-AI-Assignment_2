@@ -1,0 +1,2943 @@
+{
+  "id": "run-3fe748f4",
+  "created_at": "2026-12-05T21:23:16+00:00",
+  "updated_at": "2026-12-05T21:23:20+00:00",
+  "initiated_by": "n8n",
+  "status": "finalized",
+  "version": 2,
+  "params": {
+    "topic": "photosynthesis",
+    "num_questions": 6,
+    "docs": [],
+    "inject_unsupported": true
+  },
+  "llm_mode": "offline (rule-based)",
+  "notes": {
+    "title": "Study notes: photosynthesis",
+    "summary": "Notes built from 7 retrieved passages of photosynthesis.md.",
+    "learning_objectives": [
+      "Explain Photosynthesis",
+      "Explain Chloroplast",
+      "Explain Limiting factor",
+      "Explain Cellular respiration"
+    ],
+    "key_concepts": [
+      {
+        "term": "Photosynthesis",
+        "definition": "the process by which green plants, algae and some bacteria use light energy to make glucose from carbon dioxide and water",
+        "citations": [
+          "photosynthesis.md#c0"
+        ]
+      },
+      {
+        "term": "Chloroplast",
+        "definition": "the organelle in plant cells where photosynthesis takes place",
+        "citations": [
+          "photosynthesis.md#c0"
+        ]
+      },
+      {
+        "term": "Limiting factor",
+        "definition": "the factor that is in shortest supply and therefore controls the rate of photosynthesis",
+        "citations": [
+          "photosynthesis.md#c5"
+        ]
+      },
+      {
+        "term": "Cellular respiration",
+        "definition": "the opposite process: it breaks down glucose to release energy, uses oxygen and gives off carbon dioxide and water",
+        "citations": [
+          "photosynthesis.md#c6"
+        ]
+      },
+      {
+        "term": "Thylakoid",
+        "definition": "a flattened membrane sac inside the chloroplast where the light-dependent reactions occur",
+        "citations": [
+          "photosynthesis.md#c1"
+        ]
+      },
+      {
+        "term": "Stroma",
+        "definition": "the fluid that surrounds the thylakoids, and it is where the Calvin cycle takes place",
+        "citations": [
+          "photosynthesis.md#c1"
+        ]
+      },
+      {
+        "term": "Chlorophyll",
+        "definition": "the green pigment that absorbs light energy for photosynthesis",
+        "citations": [
+          "photosynthesis.md#c1"
+        ]
+      },
+      {
+        "term": "Carotenoids",
+        "definition": "accessory pigments that absorb blue-green light and protect chlorophyll from damage by strong light",
+        "citations": [
+          "photosynthesis.md#c1"
+        ]
+      },
+      {
+        "term": "Photolysis",
+        "definition": "the splitting of water using light energy, and it releases oxygen, protons and electrons",
+        "citations": [
+          "photosynthesis.md#c3"
+        ]
+      },
+      {
+        "term": "ATP",
+        "definition": "the energy-carrying molecule of the cell",
+        "citations": [
+          "photosynthesis.md#c3"
+        ]
+      },
+      {
+        "term": "NADPH",
+        "definition": "a carrier molecule that brings high-energy electrons to the Calvin cycle",
+        "citations": [
+          "photosynthesis.md#c3"
+        ]
+      },
+      {
+        "term": "Calvin cycle",
+        "definition": "the second stage of photosynthesis and it takes place in the stroma",
+        "citations": [
+          "photosynthesis.md#c3"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Unit 3: Photosynthesis (Biology, Class Notes). (photosynthesis.md)",
+        "points": [
+          {
+            "text": "Photosynthesis is the process by which green plants, algae and some bacteria use light energy to make glucose from carbon dioxide and water.",
+            "citations": [
+              "photosynthesis.md#c0"
+            ]
+          },
+          {
+            "text": "The chloroplast is the organelle in plant cells where photosynthesis takes place.",
+            "citations": [
+              "photosynthesis.md#c0"
+            ]
+          },
+          {
+            "text": "Photosynthesis is the main way energy from the Sun enters food chains on Earth.",
+            "citations": [
+              "photosynthesis.md#c0"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Chloroplasts are found mostly in the mesophyll cells of leaves. (photosynthesis.md)",
+        "points": [
+          {
+            "text": "Chlorophyll is the green pigment that absorbs light energy for photosynthesis.",
+            "citations": [
+              "photosynthesis.md#c1"
+            ]
+          },
+          {
+            "text": "Chlorophyll absorbs mainly red and blue light and reflects green light, which is why leaves look green.",
+            "citations": [
+              "photosynthesis.md#c1"
+            ]
+          },
+          {
+            "text": "Carotenoids are accessory pigments that absorb blue-green light and protect chlorophyll from damage by strong light.",
+            "citations": [
+              "photosynthesis.md#c1"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Stomata are tiny pores on the surface of leaves that let carbon... (photosynthesis.md)",
+        "points": [
+          {
+            "text": "In this stage, light energy splits water molecules.",
+            "citations": [
+              "photosynthesis.md#c2"
+            ]
+          },
+          {
+            "text": "Photolysis is the splitting of water using light energy, and it releases oxygen, protons and electrons.",
+            "citations": [
+              "photosynthesis.md#c2"
+            ]
+          },
+          {
+            "text": "Stomata are tiny pores on the surface of leaves that let carbon dioxide enter and oxygen leave.",
+            "citations": [
+              "photosynthesis.md#c2"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The electrons move along an electron transport chain, and their... (photosynthesis.md)",
+        "points": [
+          {
+            "text": "The Calvin cycle is the second stage of photosynthesis and it takes place in the stroma.",
+            "citations": [
+              "photosynthesis.md#c3"
+            ]
+          },
+          {
+            "text": "All of the oxygen given off by plants comes from the water that is split in photolysis, not from carbon dioxide.",
+            "citations": [
+              "photosynthesis.md#c3"
+            ]
+          },
+          {
+            "text": "NADPH is a carrier molecule that brings high-energy electrons to the Calvin cycle.",
+            "citations": [
+              "photosynthesis.md#c3"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Calvin cycle is the second stage of photosynthesis and it takes... (photosynthesis.md)",
+        "points": [
+          {
+            "text": "Calvin cycle is the second stage of photosynthesis and it takes place in the stroma.",
+            "citations": [
+              "photosynthesis.md#c4"
+            ]
+          },
+          {
+            "text": "RuBisCO is the enzyme that fixes carbon dioxide in the Calvin cycle.",
+            "citations": [
+              "photosynthesis.md#c4"
+            ]
+          },
+          {
+            "text": "It does not need light directly, but it uses the ATP and NADPH made in the light-dependent reactions.",
+            "citations": [
+              "photosynthesis.md#c4"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "A limiting factor is the factor that is in shortest supply and... (photosynthesis.md)",
+        "points": [
+          {
+            "text": "The three main limiting factors are light intensity, carbon dioxide concentration and temperature.",
+            "citations": [
+              "photosynthesis.md#c5"
+            ]
+          },
+          {
+            "text": "When light intensity increases, the rate of photosynthesis rises until another factor becomes limiting.",
+            "citations": [
+              "photosynthesis.md#c5"
+            ]
+          },
+          {
+            "text": "Photosynthesis produces the oxygen that most living organisms need for aerobic respiration.",
+            "citations": [
+              "photosynthesis.md#c5"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "It also removes carbon dioxide from the atmosphere, which helps to... (photosynthesis.md)",
+        "points": [
+          {
+            "text": "Farmers in greenhouses raise carbon dioxide levels and use artificial lighting to increase crop yield, because they are removing limiting factors.",
+            "citations": [
+              "photosynthesis.md#c6"
+            ]
+          },
+          {
+            "text": "Cellular respiration is the opposite process: it breaks down glucose to release energy, uses oxygen and gives off carbon dioxide and water.",
+            "citations": [
+              "photosynthesis.md#c6"
+            ]
+          },
+          {
+            "text": "It also removes carbon dioxide from the atmosphere, which helps to regulate the climate.",
+            "citations": [
+              "photosynthesis.md#c6"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "question": "Which of the following best describes Chloroplast?",
+      "options": [
+        "the energy-carrying molecule of the cell",
+        "the opposite process: it breaks down glucose to release energy, uses oxygen and gives off carbon dioxide and...",
+        "the factor that is in shortest supply and therefore controls the rate of photosynthesis",
+        "the organelle in plant cells where photosynthesis takes place"
+      ],
+      "answer_index": 3,
+      "explanation": "The material states: Chloroplast is the organelle in plant cells where photosynthesis takes place.",
+      "citations": [
+        "photosynthesis.md#c0"
+      ],
+      "proposed_difficulty": "easy",
+      "id": "Q1",
+      "origin": "material",
+      "review": {
+        "question_id": "Q2",
+        "round": 1,
+        "verdict": "supported",
+        "reason": "Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+        "suggested_fix": "",
+        "grounding_score": 1.0,
+        "cited_grounding": 1.0,
+        "best_evidence": "photosynthesis.md#c0",
+        "evidence_ids": [
+          "photosynthesis.md#c0",
+          "photosynthesis.md#c1",
+          "photosynthesis.md#c3",
+          "photosynthesis.md#c4"
+        ],
+        "method": "grounding score"
+      },
+      "bloom_level": "remember",
+      "difficulty": "easy",
+      "specialist": {
+        "id": "Q1",
+        "bloom_level": "remember",
+        "difficulty": "easy",
+        "difficulty_score": 1,
+        "flags": [],
+        "rationale": "Bloom level 'remember' (base difficulty 1)"
+      }
+    },
+    {
+      "question": "Which of the following best describes Limiting factor?",
+      "options": [
+        "the organelle in plant cells where photosynthesis takes place",
+        "the second stage of photosynthesis and it takes place in the stroma",
+        "the factor that is in shortest supply and therefore controls the rate of photosynthesis",
+        "the process by which green plants, algae and some bacteria use light energy to make glucose from carbon..."
+      ],
+      "answer_index": 2,
+      "explanation": "The material states: Limiting factor is the factor that is in shortest supply and therefore controls the rate of photosynthesis.",
+      "citations": [
+        "photosynthesis.md#c5"
+      ],
+      "proposed_difficulty": "easy",
+      "id": "Q2",
+      "origin": "material",
+      "review": {
+        "question_id": "Q3",
+        "round": 1,
+        "verdict": "supported",
+        "reason": "Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+        "suggested_fix": "",
+        "grounding_score": 1.0,
+        "cited_grounding": 1.0,
+        "best_evidence": "photosynthesis.md#c5",
+        "evidence_ids": [
+          "photosynthesis.md#c5",
+          "photosynthesis.md#c4",
+          "photosynthesis.md#c6",
+          "computer_networks_tcp_ip.md#c4"
+        ],
+        "method": "grounding score"
+      },
+      "bloom_level": "remember",
+      "difficulty": "easy",
+      "specialist": {
+        "id": "Q2",
+        "bloom_level": "remember",
+        "difficulty": "easy",
+        "difficulty_score": 1,
+        "flags": [],
+        "rationale": "Bloom level 'remember' (base difficulty 1)"
+      }
+    },
+    {
+      "question": "Which of the following best describes Cellular respiration?",
+      "options": [
+        "a flattened membrane sac inside the chloroplast where the light-dependent reactions occur",
+        "the energy-carrying molecule of the cell",
+        "the opposite process: it breaks down glucose to release energy, uses oxygen and gives off carbon dioxide and...",
+        "the second stage of photosynthesis and it takes place in the stroma"
+      ],
+      "answer_index": 2,
+      "explanation": "The material states: Cellular respiration is the opposite process: it breaks down glucose to release energy, uses oxygen and gives off carbon dioxide and water.",
+      "citations": [
+        "photosynthesis.md#c6"
+      ],
+      "proposed_difficulty": "easy",
+      "id": "Q3",
+      "origin": "material",
+      "review": {
+        "question_id": "Q4",
+        "round": 1,
+        "verdict": "supported",
+        "reason": "Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+        "suggested_fix": "",
+        "grounding_score": 1.0,
+        "cited_grounding": 1.0,
+        "best_evidence": "photosynthesis.md#c6",
+        "evidence_ids": [
+          "photosynthesis.md#c6",
+          "photosynthesis.md#c5",
+          "photosynthesis.md#c3",
+          "photosynthesis.md#c0"
+        ],
+        "method": "grounding score"
+      },
+      "bloom_level": "remember",
+      "difficulty": "easy",
+      "specialist": {
+        "id": "Q3",
+        "bloom_level": "remember",
+        "difficulty": "easy",
+        "difficulty_score": 1,
+        "flags": [],
+        "rationale": "Bloom level 'remember' (base difficulty 1)"
+      }
+    },
+    {
+      "question": "Fill in the blank: Temperature affects the rate because the _____ is controlled by enzymes.",
+      "options": [
+        "Calvin cycle",
+        "Cellular respiration",
+        "Photolysis",
+        "Limiting factor"
+      ],
+      "answer_index": 0,
+      "explanation": "From the material: \"Temperature affects the rate because the Calvin cycle is controlled by enzymes.\"",
+      "citations": [
+        "photosynthesis.md#c5"
+      ],
+      "proposed_difficulty": "medium",
+      "id": "Q4",
+      "origin": "material",
+      "review": {
+        "question_id": "Q5",
+        "round": 1,
+        "verdict": "supported",
+        "reason": "Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+        "suggested_fix": "",
+        "grounding_score": 1.0,
+        "cited_grounding": 1.0,
+        "best_evidence": "photosynthesis.md#c5",
+        "evidence_ids": [
+          "photosynthesis.md#c5",
+          "photosynthesis.md#c4",
+          "photosynthesis.md#c3",
+          "photosynthesis.md#c1"
+        ],
+        "method": "grounding score"
+      },
+      "bloom_level": "understand",
+      "difficulty": "medium",
+      "specialist": {
+        "id": "Q4",
+        "bloom_level": "understand",
+        "difficulty": "medium",
+        "difficulty_score": 2,
+        "flags": [],
+        "rationale": "Bloom level 'understand' (base difficulty 2)"
+      }
+    },
+    {
+      "question": "Fill in the blank: A _____ is a flattened membrane sac inside the chloroplast where the light-dependent reactions occur.",
+      "options": [
+        "Calvin cycle",
+        "Cellular respiration",
+        "Thylakoid",
+        "ATP"
+      ],
+      "answer_index": 2,
+      "explanation": "From the material: \"A thylakoid is a flattened membrane sac inside the chloroplast where the light-dependent reactions occur.\"",
+      "citations": [
+        "photosynthesis.md#c1"
+      ],
+      "proposed_difficulty": "medium",
+      "id": "Q5",
+      "origin": "material",
+      "review": {
+        "question_id": "Q6",
+        "round": 1,
+        "verdict": "supported",
+        "reason": "Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+        "suggested_fix": "",
+        "grounding_score": 1.0,
+        "cited_grounding": 1.0,
+        "best_evidence": "photosynthesis.md#c1",
+        "evidence_ids": [
+          "photosynthesis.md#c1",
+          "photosynthesis.md#c2",
+          "photosynthesis.md#c0",
+          "photosynthesis.md#c4"
+        ],
+        "method": "grounding score"
+      },
+      "bloom_level": "remember",
+      "difficulty": "easy",
+      "specialist": {
+        "id": "Q5",
+        "bloom_level": "remember",
+        "difficulty": "easy",
+        "difficulty_score": 1,
+        "flags": [],
+        "rationale": "Bloom level 'remember' (base difficulty 1)"
+      }
+    },
+    {
+      "question": "Fill in the blank: When _____ close on hot days to save water, less carbon dioxide can enter the leaf.",
+      "options": [
+        "Photolysis",
+        "Light-dependent reactions",
+        "Photosynthesis",
+        "Stomata"
+      ],
+      "answer_index": 3,
+      "explanation": "From the material: \"When stomata close on hot days to save water, less carbon dioxide can enter the leaf.\"",
+      "citations": [
+        "photosynthesis.md#c2"
+      ],
+      "proposed_difficulty": "medium",
+      "id": "Q6",
+      "origin": "material",
+      "revision": 1,
+      "review": {
+        "question_id": "Q7",
+        "round": 3,
+        "verdict": "supported",
+        "reason": "Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+        "suggested_fix": "",
+        "grounding_score": 1.0,
+        "cited_grounding": 1.0,
+        "best_evidence": "photosynthesis.md#c2",
+        "evidence_ids": [
+          "photosynthesis.md#c2",
+          "photosynthesis.md#c0",
+          "photosynthesis.md#c6",
+          "photosynthesis.md#c3"
+        ],
+        "method": "grounding score"
+      },
+      "bloom_level": "remember",
+      "difficulty": "easy",
+      "specialist": {
+        "id": "Q6",
+        "bloom_level": "remember",
+        "difficulty": "easy",
+        "difficulty_score": 1,
+        "flags": [],
+        "rationale": "Bloom level 'remember' (base difficulty 1)"
+      }
+    },
+    {
+      "question": "Fill in the blank: Calvin cycle is the second stage of photosynthesis and it takes place in the _____.",
+      "options": [
+        "Photolysis",
+        "Calvin cycle",
+        "ATP",
+        "Stroma"
+      ],
+      "answer_index": 3,
+      "explanation": "From the material: \"Calvin cycle is the second stage of photosynthesis and it takes place in the stroma.\"",
+      "citations": [
+        "photosynthesis.md#c4"
+      ],
+      "proposed_difficulty": "medium",
+      "id": "Q7",
+      "origin": "material",
+      "revision": 1,
+      "review": {
+        "question_id": "Q1",
+        "round": 1,
+        "verdict": "supported",
+        "reason": "Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+        "suggested_fix": "",
+        "grounding_score": 1.0,
+        "cited_grounding": 1.0,
+        "best_evidence": "photosynthesis.md#c4",
+        "evidence_ids": [
+          "photosynthesis.md#c4",
+          "photosynthesis.md#c3",
+          "photosynthesis.md#c1",
+          "photosynthesis.md#c2"
+        ],
+        "method": "grounding score"
+      },
+      "bloom_level": "remember",
+      "difficulty": "easy",
+      "specialist": {
+        "id": "Q7",
+        "bloom_level": "remember",
+        "difficulty": "easy",
+        "difficulty_score": 1,
+        "flags": [],
+        "rationale": "Bloom level 'remember' (base difficulty 1)"
+      }
+    }
+  ],
+  "removed_questions": [],
+  "reviews": [
+    {
+      "question_id": "Q1",
+      "round": 1,
+      "verdict": "supported",
+      "reason": "Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+      "suggested_fix": "",
+      "grounding_score": 1.0,
+      "cited_grounding": 1.0,
+      "best_evidence": "photosynthesis.md#c0",
+      "evidence_ids": [
+        "photosynthesis.md#c0",
+        "photosynthesis.md#c4",
+        "photosynthesis.md#c3",
+        "photosynthesis.md#c1"
+      ],
+      "method": "grounding score"
+    },
+    {
+      "question_id": "Q2",
+      "round": 1,
+      "verdict": "supported",
+      "reason": "Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+      "suggested_fix": "",
+      "grounding_score": 1.0,
+      "cited_grounding": 1.0,
+      "best_evidence": "photosynthesis.md#c0",
+      "evidence_ids": [
+        "photosynthesis.md#c0",
+        "photosynthesis.md#c1",
+        "photosynthesis.md#c3",
+        "photosynthesis.md#c4"
+      ],
+      "method": "grounding score"
+    },
+    {
+      "question_id": "Q3",
+      "round": 1,
+      "verdict": "supported",
+      "reason": "Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+      "suggested_fix": "",
+      "grounding_score": 1.0,
+      "cited_grounding": 1.0,
+      "best_evidence": "photosynthesis.md#c5",
+      "evidence_ids": [
+        "photosynthesis.md#c5",
+        "photosynthesis.md#c4",
+        "photosynthesis.md#c6",
+        "computer_networks_tcp_ip.md#c4"
+      ],
+      "method": "grounding score"
+    },
+    {
+      "question_id": "Q4",
+      "round": 1,
+      "verdict": "supported",
+      "reason": "Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+      "suggested_fix": "",
+      "grounding_score": 1.0,
+      "cited_grounding": 1.0,
+      "best_evidence": "photosynthesis.md#c6",
+      "evidence_ids": [
+        "photosynthesis.md#c6",
+        "photosynthesis.md#c5",
+        "photosynthesis.md#c3",
+        "photosynthesis.md#c0"
+      ],
+      "method": "grounding score"
+    },
+    {
+      "question_id": "Q5",
+      "round": 1,
+      "verdict": "supported",
+      "reason": "Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+      "suggested_fix": "",
+      "grounding_score": 1.0,
+      "cited_grounding": 1.0,
+      "best_evidence": "photosynthesis.md#c5",
+      "evidence_ids": [
+        "photosynthesis.md#c5",
+        "photosynthesis.md#c4",
+        "photosynthesis.md#c3",
+        "photosynthesis.md#c1"
+      ],
+      "method": "grounding score"
+    },
+    {
+      "question_id": "Q6",
+      "round": 1,
+      "verdict": "supported",
+      "reason": "Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+      "suggested_fix": "",
+      "grounding_score": 1.0,
+      "cited_grounding": 1.0,
+      "best_evidence": "photosynthesis.md#c1",
+      "evidence_ids": [
+        "photosynthesis.md#c1",
+        "photosynthesis.md#c2",
+        "photosynthesis.md#c0",
+        "photosynthesis.md#c4"
+      ],
+      "method": "grounding score"
+    },
+    {
+      "question_id": "Q7",
+      "round": 1,
+      "verdict": "unsupported",
+      "reason": "No valid citation to the course material.",
+      "suggested_fix": "Rewrite the question so the answer is stated in the course material.",
+      "grounding_score": 0.25,
+      "cited_grounding": 0.0,
+      "best_evidence": "photosynthesis.md#c2",
+      "evidence_ids": [
+        "photosynthesis.md#c2",
+        "photosynthesis.md#c0",
+        "photosynthesis.md#c5",
+        "photosynthesis.md#c6"
+      ],
+      "method": "grounding score"
+    },
+    {
+      "question_id": "Q7",
+      "round": 2,
+      "verdict": "unsupported",
+      "reason": "Defense rejected: it relies on outside knowledge, not on the course material. No valid citation to the course material.",
+      "suggested_fix": "Rewrite the question so the answer is stated in the course material.",
+      "grounding_score": 0.25,
+      "cited_grounding": 0.0,
+      "best_evidence": "photosynthesis.md#c2",
+      "evidence_ids": [
+        "photosynthesis.md#c2",
+        "photosynthesis.md#c0",
+        "photosynthesis.md#c5",
+        "photosynthesis.md#c6"
+      ],
+      "method": "grounding score"
+    },
+    {
+      "question_id": "Q7",
+      "round": 3,
+      "verdict": "supported",
+      "reason": "Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+      "suggested_fix": "",
+      "grounding_score": 1.0,
+      "cited_grounding": 1.0,
+      "best_evidence": "photosynthesis.md#c2",
+      "evidence_ids": [
+        "photosynthesis.md#c2",
+        "photosynthesis.md#c0",
+        "photosynthesis.md#c6",
+        "photosynthesis.md#c3"
+      ],
+      "method": "grounding score"
+    },
+    {
+      "question_id": "Q1",
+      "round": 1,
+      "verdict": "supported",
+      "reason": "Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+      "suggested_fix": "",
+      "grounding_score": 1.0,
+      "cited_grounding": 1.0,
+      "best_evidence": "photosynthesis.md#c4",
+      "evidence_ids": [
+        "photosynthesis.md#c4",
+        "photosynthesis.md#c3",
+        "photosynthesis.md#c1",
+        "photosynthesis.md#c2"
+      ],
+      "method": "grounding score"
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "C1",
+      "type": "unsupported_question",
+      "question_id": "Q7",
+      "parties": [
+        "Quiz Creator",
+        "Accuracy Reviewer"
+      ],
+      "rounds": [
+        {
+          "round": 1,
+          "Accuracy Reviewer": "unsupported: No valid citation to the course material.",
+          "Quiz Creator": "defend: This is a well-known fact related to the topic, so students should know it.",
+          "question_before": "In which year was the idea of photosynthesis first published in a scientific journal?",
+          "question_after": "In which year was the idea of photosynthesis first published in a scientific journal?"
+        },
+        {
+          "round": 2,
+          "Accuracy Reviewer": "unsupported: Defense rejected: it relies on outside knowledge, not on the course material. No valid citation to the course material.",
+          "Quiz Creator": "revise: Rewrote the question so it is answered directly by photosynthesis.md#c2.",
+          "question_before": "In which year was the idea of photosynthesis first published in a scientific journal?",
+          "question_after": "Fill in the blank: When _____ close on hot days to save water, less carbon dioxide can enter the leaf."
+        }
+      ],
+      "rule": "Evidence-first rule: a question the Accuracy Reviewer cannot ground in the course material is revised (max 2 rounds); a defense without a citation is not accepted; if still unsupported it is removed.",
+      "resolution": "Resolved in round 3: the revised question is supported by photosynthesis.md#c2.",
+      "outcome": "revised"
+    },
+    {
+      "id": "C2",
+      "type": "difficulty_disagreement",
+      "parties": [
+        "Quiz Creator",
+        "Pedagogy Specialist (A2A)"
+      ],
+      "details": [
+        {
+          "question_id": "Q6",
+          "Quiz Creator": "medium",
+          "Pedagogy Specialist": "easy",
+          "specialist_rationale": "Bloom level 'remember' (base difficulty 1)"
+        },
+        {
+          "question_id": "Q7",
+          "Quiz Creator": "medium",
+          "Pedagogy Specialist": "easy",
+          "specialist_rationale": "Bloom level 'remember' (base difficulty 1)"
+        }
+      ],
+      "rule": "Domain-authority rule: for difficulty and Bloom level the Pedagogy Specialist (A2A) wins; the Quiz Creator's original label is kept in the record.",
+      "resolution": "Adopted the specialist's difficulty for 2 question(s).",
+      "outcome": "specialist_wins"
+    },
+    {
+      "id": "C3",
+      "type": "teacher_override",
+      "parties": [
+        "Teacher",
+        "Agent team"
+      ],
+      "summary": "Teacher rejected version 1 that the agents had accepted.",
+      "details": [
+        {
+          "ts": "2026-12-05T21:23:18+00:00",
+          "version": 1,
+          "decision": "rejected",
+          "teacher": "Priyanshi Raj (acting as teacher)",
+          "comments": "Q1 only tests recall of a definition. Please replace it with a question about a different part of the material.",
+          "mode": "revise",
+          "question_ids": [
+            "Q1"
+          ]
+        }
+      ],
+      "rule": "Human-authority rule: the teacher's decision overrides any agent consensus.",
+      "resolution": "Revision requested",
+      "outcome": "revise"
+    },
+    {
+      "id": "C4",
+      "type": "difficulty_disagreement",
+      "parties": [
+        "Quiz Creator",
+        "Pedagogy Specialist (A2A)"
+      ],
+      "details": [
+        {
+          "question_id": "Q5",
+          "Quiz Creator": "medium",
+          "Pedagogy Specialist": "easy",
+          "specialist_rationale": "Bloom level 'remember' (base difficulty 1)"
+        },
+        {
+          "question_id": "Q6",
+          "Quiz Creator": "medium",
+          "Pedagogy Specialist": "easy",
+          "specialist_rationale": "Bloom level 'remember' (base difficulty 1)"
+        },
+        {
+          "question_id": "Q7",
+          "Quiz Creator": "medium",
+          "Pedagogy Specialist": "easy",
+          "specialist_rationale": "Bloom level 'remember' (base difficulty 1)"
+        }
+      ],
+      "rule": "Domain-authority rule: for difficulty and Bloom level the Pedagogy Specialist (A2A) wins; the Quiz Creator's original label is kept in the record.",
+      "resolution": "Adopted the specialist's difficulty for 3 question(s).",
+      "outcome": "specialist_wins"
+    }
+  ],
+  "a2a": [
+    {
+      "ts": "2026-12-05T21:23:16+00:00",
+      "ok": true,
+      "agent": "Pedagogy Specialist",
+      "endpoint": "http://localhost:8001/",
+      "summary": "Rated 7 questions. Difficulty mix: {'easy': 6, 'medium': 1}. More than 60% of questions are pure recall; consider adding 'why/how' or comparison questions. No hard questions; consider one analysis-level question.",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": "42775122-2b98-4062-9379-aa17b9d2fe2f",
+        "method": "message/send",
+        "params": {
+          "message": {
+            "kind": "message",
+            "role": "user",
+            "messageId": "e48facab-612b-4562-b50a-c7ea3661590b",
+            "contextId": "run-3fe748f4",
+            "parts": [
+              {
+                "kind": "text",
+                "text": "Please rate these quiz questions (Bloom level + difficulty)."
+              },
+              {
+                "kind": "data",
+                "data": {
+                  "questions": [
+                    {
+                      "id": "Q1",
+                      "question": "Which of the following best describes Photosynthesis?",
+                      "options": [
+                        "the second stage of photosynthesis and it takes place in the stroma",
+                        "the organelle in plant cells where photosynthesis takes place",
+                        "the process by which green plants, algae and some bacteria use light energy to make glucose from carbon...",
+                        "the factor that is in shortest supply and therefore controls the rate of photosynthesis"
+                      ],
+                      "answer_index": 2
+                    },
+                    {
+                      "id": "Q2",
+                      "question": "Which of the following best describes Chloroplast?",
+                      "options": [
+                        "the energy-carrying molecule of the cell",
+                        "the opposite process: it breaks down glucose to release energy, uses oxygen and gives off carbon dioxide and...",
+                        "the factor that is in shortest supply and therefore controls the rate of photosynthesis",
+                        "the organelle in plant cells where photosynthesis takes place"
+                      ],
+                      "answer_index": 3
+                    },
+                    {
+                      "id": "Q3",
+                      "question": "Which of the following best describes Limiting factor?",
+                      "options": [
+                        "the organelle in plant cells where photosynthesis takes place",
+                        "the second stage of photosynthesis and it takes place in the stroma",
+                        "the factor that is in shortest supply and therefore controls the rate of photosynthesis",
+                        "the process by which green plants, algae and some bacteria use light energy to make glucose from carbon..."
+                      ],
+                      "answer_index": 2
+                    },
+                    {
+                      "id": "Q4",
+                      "question": "Which of the following best describes Cellular respiration?",
+                      "options": [
+                        "a flattened membrane sac inside the chloroplast where the light-dependent reactions occur",
+                        "the energy-carrying molecule of the cell",
+                        "the opposite process: it breaks down glucose to release energy, uses oxygen and gives off carbon dioxide and...",
+                        "the second stage of photosynthesis and it takes place in the stroma"
+                      ],
+                      "answer_index": 2
+                    },
+                    {
+                      "id": "Q5",
+                      "question": "Fill in the blank: Temperature affects the rate because the _____ is controlled by enzymes.",
+                      "options": [
+                        "Calvin cycle",
+                        "Cellular respiration",
+                        "Photolysis",
+                        "Limiting factor"
+                      ],
+                      "answer_index": 0
+                    },
+                    {
+                      "id": "Q6",
+                      "question": "Fill in the blank: A _____ is a flattened membrane sac inside the chloroplast where the light-dependent reactions occur.",
+                      "options": [
+                        "Calvin cycle",
+                        "Cellular respiration",
+                        "Thylakoid",
+                        "ATP"
+                      ],
+                      "answer_index": 2
+                    },
+                    {
+                      "id": "Q7",
+                      "question": "Fill in the blank: When _____ close on hot days to save water, less carbon dioxide can enter the leaf.",
+                      "options": [
+                        "Photolysis",
+                        "Light-dependent reactions",
+                        "Photosynthesis",
+                        "Stomata"
+                      ],
+                      "answer_index": 3
+                    }
+                  ]
+                }
+              }
+            ],
+            "metadata": {
+              "skill": "calibrate_quiz",
+              "sender": "Study Assistant Coordinator"
+            }
+          },
+          "configuration": {
+            "blocking": true,
+            "acceptedOutputModes": [
+              "application/json"
+            ]
+          }
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": "42775122-2b98-4062-9379-aa17b9d2fe2f",
+        "result": {
+          "kind": "task",
+          "id": "aa1ee7f4-a227-4b58-9f15-7c9a35fd1f93",
+          "contextId": "run-3fe748f4",
+          "status": {
+            "state": "completed",
+            "timestamp": "2026-12-05T21:23:16+00:00",
+            "message": {
+              "kind": "message",
+              "role": "agent",
+              "messageId": "9fa9c4d6-3d7a-460f-871a-f497e28e9f19",
+              "taskId": "aa1ee7f4-a227-4b58-9f15-7c9a35fd1f93",
+              "contextId": "run-3fe748f4",
+              "parts": [
+                {
+                  "kind": "text",
+                  "text": "Rated 7 questions. Difficulty mix: {'easy': 6, 'medium': 1}. More than 60% of questions are pure recall; consider adding 'why/how' or comparison questions. No hard questions; consider one analysis-level question."
+                }
+              ]
+            }
+          },
+          "history": [
+            {
+              "kind": "message",
+              "role": "user",
+              "messageId": "e48facab-612b-4562-b50a-c7ea3661590b",
+              "contextId": "run-3fe748f4",
+              "parts": [
+                {
+                  "kind": "text",
+                  "text": "Please rate these quiz questions (Bloom level + difficulty)."
+                },
+                {
+                  "kind": "data",
+                  "data": {
+                    "questions": [
+                      {
+                        "id": "Q1",
+                        "question": "Which of the following best describes Photosynthesis?",
+                        "options": [
+                          "the second stage of photosynthesis and it takes place in the stroma",
+                          "the organelle in plant cells where photosynthesis takes place",
+                          "the process by which green plants, algae and some bacteria use light energy to make glucose from carbon...",
+                          "the factor that is in shortest supply and therefore controls the rate of photosynthesis"
+                        ],
+                        "answer_index": 2
+                      },
+                      {
+                        "id": "Q2",
+                        "question": "Which of the following best describes Chloroplast?",
+                        "options": [
+                          "the energy-carrying molecule of the cell",
+                          "the opposite process: it breaks down glucose to release energy, uses oxygen and gives off carbon dioxide and...",
+                          "the factor that is in shortest supply and therefore controls the rate of photosynthesis",
+                          "the organelle in plant cells where photosynthesis takes place"
+                        ],
+                        "answer_index": 3
+                      },
+                      {
+                        "id": "Q3",
+                        "question": "Which of the following best describes Limiting factor?",
+                        "options": [
+                          "the organelle in plant cells where photosynthesis takes place",
+                          "the second stage of photosynthesis and it takes place in the stroma",
+                          "the factor that is in shortest supply and therefore controls the rate of photosynthesis",
+                          "the process by which green plants, algae and some bacteria use light energy to make glucose from carbon..."
+                        ],
+                        "answer_index": 2
+                      },
+                      {
+                        "id": "Q4",
+                        "question": "Which of the following best describes Cellular respiration?",
+                        "options": [
+                          "a flattened membrane sac inside the chloroplast where the light-dependent reactions occur",
+                          "the energy-carrying molecule of the cell",
+                          "the opposite process: it breaks down glucose to release energy, uses oxygen and gives off carbon dioxide and...",
+                          "the second stage of photosynthesis and it takes place in the stroma"
+                        ],
+                        "answer_index": 2
+                      },
+                      {
+                        "id": "Q5",
+                        "question": "Fill in the blank: Temperature affects the rate because the _____ is controlled by enzymes.",
+                        "options": [
+                          "Calvin cycle",
+                          "Cellular respiration",
+                          "Photolysis",
+                          "Limiting factor"
+                        ],
+                        "answer_index": 0
+                      },
+                      {
+                        "id": "Q6",
+                        "question": "Fill in the blank: A _____ is a flattened membrane sac inside the chloroplast where the light-dependent reactions occur.",
+                        "options": [
+                          "Calvin cycle",
+                          "Cellular respiration",
+                          "Thylakoid",
+                          "ATP"
+                        ],
+                        "answer_index": 2
+                      },
+                      {
+                        "id": "Q7",
+                        "question": "Fill in the blank: When _____ close on hot days to save water, less carbon dioxide can enter the leaf.",
+                        "options": [
+                          "Photolysis",
+                          "Light-dependent reactions",
+                          "Photosynthesis",
+                          "Stomata"
+                        ],
+                        "answer_index": 3
+                      }
+                    ]
+                  }
+                }
+              ],
+              "metadata": {
+                "skill": "calibrate_quiz",
+                "sender": "Study Assistant Coordinator"
+              },
+              "taskId": "aa1ee7f4-a227-4b58-9f15-7c9a35fd1f93"
+            },
+            {
+              "kind": "message",
+              "role": "agent",
+              "messageId": "9fa9c4d6-3d7a-460f-871a-f497e28e9f19",
+              "taskId": "aa1ee7f4-a227-4b58-9f15-7c9a35fd1f93",
+              "contextId": "run-3fe748f4",
+              "parts": [
+                {
+                  "kind": "text",
+                  "text": "Rated 7 questions. Difficulty mix: {'easy': 6, 'medium': 1}. More than 60% of questions are pure recall; consider adding 'why/how' or comparison questions. No hard questions; consider one analysis-level question."
+                }
+              ]
+            }
+          ],
+          "artifacts": [
+            {
+              "artifactId": "b0cb8204-fed2-4a0f-8dd5-1b1b9ab9e0e7",
+              "name": "difficulty_calibration",
+              "description": "Per-question Bloom level, difficulty and quality flags",
+              "parts": [
+                {
+                  "kind": "data",
+                  "data": {
+                    "ratings": [
+                      {
+                        "id": "Q1",
+                        "bloom_level": "remember",
+                        "difficulty": "easy",
+                        "difficulty_score": 1,
+                        "flags": [],
+                        "rationale": "Bloom level 'remember' (base difficulty 1)"
+                      },
+                      {
+                        "id": "Q2",
+                        "bloom_level": "remember",
+                        "difficulty": "easy",
+                        "difficulty_score": 1,
+                        "flags": [],
+                        "rationale": "Bloom level 'remember' (base difficulty 1)"
+                      },
+                      {
+                        "id": "Q3",
+                        "bloom_level": "remember",
+                        "difficulty": "easy",
+                        "difficulty_score": 1,
+                        "flags": [],
+                        "rationale": "Bloom level 'remember' (base difficulty 1)"
+                      },
+                      {
+                        "id": "Q4",
+                        "bloom_level": "remember",
+                        "difficulty": "easy",
+                        "difficulty_score": 1,
+                        "flags": [],
+                        "rationale": "Bloom level 'remember' (base difficulty 1)"
+                      },
+                      {
+                        "id": "Q5",
+                        "bloom_level": "understand",
+                        "difficulty": "medium",
+                        "difficulty_score": 2,
+                        "flags": [],
+                        "rationale": "Bloom level 'understand' (base difficulty 2)"
+                      },
+                      {
+                        "id": "Q6",
+                        "bloom_level": "remember",
+                        "difficulty": "easy",
+                        "difficulty_score": 1,
+                        "flags": [],
+                        "rationale": "Bloom level 'remember' (base difficulty 1)"
+                      },
+                      {
+                        "id": "Q7",
+                        "bloom_level": "remember",
+                        "difficulty": "easy",
+                        "difficulty_score": 1,
+                        "flags": [],
+                        "rationale": "Bloom level 'remember' (base difficulty 1)"
+                      }
+                    ],
+                    "distribution": {
+                      "bloom": {
+                        "remember": 6,
+                        "understand": 1
+                      },
+                      "difficulty": {
+                        "easy": 6,
+                        "medium": 1
+                      }
+                    },
+                    "recommendations": [
+                      "More than 60% of questions are pure recall; consider adding 'why/how' or comparison questions.",
+                      "No hard questions; consider one analysis-level question."
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "metadata": {
+            "skill": "calibrate_quiz",
+            "agent": "Pedagogy Specialist"
+          }
+        }
+      }
+    },
+    {
+      "ts": "2026-12-05T21:23:18+00:00",
+      "ok": true,
+      "agent": "Pedagogy Specialist",
+      "endpoint": "http://localhost:8001/",
+      "summary": "Rated 7 questions. Difficulty mix: {'easy': 6, 'medium': 1}. More than 60% of questions are pure recall; consider adding 'why/how' or comparison questions. No hard questions; consider one analysis-level question.",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": "42b3cf91-f2f6-45bd-91ad-b284d264f498",
+        "method": "message/send",
+        "params": {
+          "message": {
+            "kind": "message",
+            "role": "user",
+            "messageId": "0f70f4e3-a6ae-41d9-b79d-007a8f311d25",
+            "contextId": "run-3fe748f4",
+            "parts": [
+              {
+                "kind": "text",
+                "text": "Please rate these quiz questions (Bloom level + difficulty)."
+              },
+              {
+                "kind": "data",
+                "data": {
+                  "questions": [
+                    {
+                      "id": "Q1",
+                      "question": "Which of the following best describes Chloroplast?",
+                      "options": [
+                        "the energy-carrying molecule of the cell",
+                        "the opposite process: it breaks down glucose to release energy, uses oxygen and gives off carbon dioxide and...",
+                        "the factor that is in shortest supply and therefore controls the rate of photosynthesis",
+                        "the organelle in plant cells where photosynthesis takes place"
+                      ],
+                      "answer_index": 3
+                    },
+                    {
+                      "id": "Q2",
+                      "question": "Which of the following best describes Limiting factor?",
+                      "options": [
+                        "the organelle in plant cells where photosynthesis takes place",
+                        "the second stage of photosynthesis and it takes place in the stroma",
+                        "the factor that is in shortest supply and therefore controls the rate of photosynthesis",
+                        "the process by which green plants, algae and some bacteria use light energy to make glucose from carbon..."
+                      ],
+                      "answer_index": 2
+                    },
+                    {
+                      "id": "Q3",
+                      "question": "Which of the following best describes Cellular respiration?",
+                      "options": [
+                        "a flattened membrane sac inside the chloroplast where the light-dependent reactions occur",
+                        "the energy-carrying molecule of the cell",
+                        "the opposite process: it breaks down glucose to release energy, uses oxygen and gives off carbon dioxide and...",
+                        "the second stage of photosynthesis and it takes place in the stroma"
+                      ],
+                      "answer_index": 2
+                    },
+                    {
+                      "id": "Q4",
+                      "question": "Fill in the blank: Temperature affects the rate because the _____ is controlled by enzymes.",
+                      "options": [
+                        "Calvin cycle",
+                        "Cellular respiration",
+                        "Photolysis",
+                        "Limiting factor"
+                      ],
+                      "answer_index": 0
+                    },
+                    {
+                      "id": "Q5",
+                      "question": "Fill in the blank: A _____ is a flattened membrane sac inside the chloroplast where the light-dependent reactions occur.",
+                      "options": [
+                        "Calvin cycle",
+                        "Cellular respiration",
+                        "Thylakoid",
+                        "ATP"
+                      ],
+                      "answer_index": 2
+                    },
+                    {
+                      "id": "Q6",
+                      "question": "Fill in the blank: When _____ close on hot days to save water, less carbon dioxide can enter the leaf.",
+                      "options": [
+                        "Photolysis",
+                        "Light-dependent reactions",
+                        "Photosynthesis",
+                        "Stomata"
+                      ],
+                      "answer_index": 3
+                    },
+                    {
+                      "id": "Q7",
+                      "question": "Fill in the blank: Calvin cycle is the second stage of photosynthesis and it takes place in the _____.",
+                      "options": [
+                        "Photolysis",
+                        "Calvin cycle",
+                        "ATP",
+                        "Stroma"
+                      ],
+                      "answer_index": 3
+                    }
+                  ]
+                }
+              }
+            ],
+            "metadata": {
+              "skill": "calibrate_quiz",
+              "sender": "Study Assistant Coordinator"
+            }
+          },
+          "configuration": {
+            "blocking": true,
+            "acceptedOutputModes": [
+              "application/json"
+            ]
+          }
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": "42b3cf91-f2f6-45bd-91ad-b284d264f498",
+        "result": {
+          "kind": "task",
+          "id": "699e9931-5376-43df-a450-0e36f070faa6",
+          "contextId": "run-3fe748f4",
+          "status": {
+            "state": "completed",
+            "timestamp": "2026-12-05T21:23:18+00:00",
+            "message": {
+              "kind": "message",
+              "role": "agent",
+              "messageId": "943cae76-61ab-40df-9ae7-c7dfe75605a5",
+              "taskId": "699e9931-5376-43df-a450-0e36f070faa6",
+              "contextId": "run-3fe748f4",
+              "parts": [
+                {
+                  "kind": "text",
+                  "text": "Rated 7 questions. Difficulty mix: {'easy': 6, 'medium': 1}. More than 60% of questions are pure recall; consider adding 'why/how' or comparison questions. No hard questions; consider one analysis-level question."
+                }
+              ]
+            }
+          },
+          "history": [
+            {
+              "kind": "message",
+              "role": "user",
+              "messageId": "0f70f4e3-a6ae-41d9-b79d-007a8f311d25",
+              "contextId": "run-3fe748f4",
+              "parts": [
+                {
+                  "kind": "text",
+                  "text": "Please rate these quiz questions (Bloom level + difficulty)."
+                },
+                {
+                  "kind": "data",
+                  "data": {
+                    "questions": [
+                      {
+                        "id": "Q1",
+                        "question": "Which of the following best describes Chloroplast?",
+                        "options": [
+                          "the energy-carrying molecule of the cell",
+                          "the opposite process: it breaks down glucose to release energy, uses oxygen and gives off carbon dioxide and...",
+                          "the factor that is in shortest supply and therefore controls the rate of photosynthesis",
+                          "the organelle in plant cells where photosynthesis takes place"
+                        ],
+                        "answer_index": 3
+                      },
+                      {
+                        "id": "Q2",
+                        "question": "Which of the following best describes Limiting factor?",
+                        "options": [
+                          "the organelle in plant cells where photosynthesis takes place",
+                          "the second stage of photosynthesis and it takes place in the stroma",
+                          "the factor that is in shortest supply and therefore controls the rate of photosynthesis",
+                          "the process by which green plants, algae and some bacteria use light energy to make glucose from carbon..."
+                        ],
+                        "answer_index": 2
+                      },
+                      {
+                        "id": "Q3",
+                        "question": "Which of the following best describes Cellular respiration?",
+                        "options": [
+                          "a flattened membrane sac inside the chloroplast where the light-dependent reactions occur",
+                          "the energy-carrying molecule of the cell",
+                          "the opposite process: it breaks down glucose to release energy, uses oxygen and gives off carbon dioxide and...",
+                          "the second stage of photosynthesis and it takes place in the stroma"
+                        ],
+                        "answer_index": 2
+                      },
+                      {
+                        "id": "Q4",
+                        "question": "Fill in the blank: Temperature affects the rate because the _____ is controlled by enzymes.",
+                        "options": [
+                          "Calvin cycle",
+                          "Cellular respiration",
+                          "Photolysis",
+                          "Limiting factor"
+                        ],
+                        "answer_index": 0
+                      },
+                      {
+                        "id": "Q5",
+                        "question": "Fill in the blank: A _____ is a flattened membrane sac inside the chloroplast where the light-dependent reactions occur.",
+                        "options": [
+                          "Calvin cycle",
+                          "Cellular respiration",
+                          "Thylakoid",
+                          "ATP"
+                        ],
+                        "answer_index": 2
+                      },
+                      {
+                        "id": "Q6",
+                        "question": "Fill in the blank: When _____ close on hot days to save water, less carbon dioxide can enter the leaf.",
+                        "options": [
+                          "Photolysis",
+                          "Light-dependent reactions",
+                          "Photosynthesis",
+                          "Stomata"
+                        ],
+                        "answer_index": 3
+                      },
+                      {
+                        "id": "Q7",
+                        "question": "Fill in the blank: Calvin cycle is the second stage of photosynthesis and it takes place in the _____.",
+                        "options": [
+                          "Photolysis",
+                          "Calvin cycle",
+                          "ATP",
+                          "Stroma"
+                        ],
+                        "answer_index": 3
+                      }
+                    ]
+                  }
+                }
+              ],
+              "metadata": {
+                "skill": "calibrate_quiz",
+                "sender": "Study Assistant Coordinator"
+              },
+              "taskId": "699e9931-5376-43df-a450-0e36f070faa6"
+            },
+            {
+              "kind": "message",
+              "role": "agent",
+              "messageId": "943cae76-61ab-40df-9ae7-c7dfe75605a5",
+              "taskId": "699e9931-5376-43df-a450-0e36f070faa6",
+              "contextId": "run-3fe748f4",
+              "parts": [
+                {
+                  "kind": "text",
+                  "text": "Rated 7 questions. Difficulty mix: {'easy': 6, 'medium': 1}. More than 60% of questions are pure recall; consider adding 'why/how' or comparison questions. No hard questions; consider one analysis-level question."
+                }
+              ]
+            }
+          ],
+          "artifacts": [
+            {
+              "artifactId": "dc2bc7cf-dbfc-43fc-823a-f00e068e31cc",
+              "name": "difficulty_calibration",
+              "description": "Per-question Bloom level, difficulty and quality flags",
+              "parts": [
+                {
+                  "kind": "data",
+                  "data": {
+                    "ratings": [
+                      {
+                        "id": "Q1",
+                        "bloom_level": "remember",
+                        "difficulty": "easy",
+                        "difficulty_score": 1,
+                        "flags": [],
+                        "rationale": "Bloom level 'remember' (base difficulty 1)"
+                      },
+                      {
+                        "id": "Q2",
+                        "bloom_level": "remember",
+                        "difficulty": "easy",
+                        "difficulty_score": 1,
+                        "flags": [],
+                        "rationale": "Bloom level 'remember' (base difficulty 1)"
+                      },
+                      {
+                        "id": "Q3",
+                        "bloom_level": "remember",
+                        "difficulty": "easy",
+                        "difficulty_score": 1,
+                        "flags": [],
+                        "rationale": "Bloom level 'remember' (base difficulty 1)"
+                      },
+                      {
+                        "id": "Q4",
+                        "bloom_level": "understand",
+                        "difficulty": "medium",
+                        "difficulty_score": 2,
+                        "flags": [],
+                        "rationale": "Bloom level 'understand' (base difficulty 2)"
+                      },
+                      {
+                        "id": "Q5",
+                        "bloom_level": "remember",
+                        "difficulty": "easy",
+                        "difficulty_score": 1,
+                        "flags": [],
+                        "rationale": "Bloom level 'remember' (base difficulty 1)"
+                      },
+                      {
+                        "id": "Q6",
+                        "bloom_level": "remember",
+                        "difficulty": "easy",
+                        "difficulty_score": 1,
+                        "flags": [],
+                        "rationale": "Bloom level 'remember' (base difficulty 1)"
+                      },
+                      {
+                        "id": "Q7",
+                        "bloom_level": "remember",
+                        "difficulty": "easy",
+                        "difficulty_score": 1,
+                        "flags": [],
+                        "rationale": "Bloom level 'remember' (base difficulty 1)"
+                      }
+                    ],
+                    "distribution": {
+                      "bloom": {
+                        "remember": 6,
+                        "understand": 1
+                      },
+                      "difficulty": {
+                        "easy": 6,
+                        "medium": 1
+                      }
+                    },
+                    "recommendations": [
+                      "More than 60% of questions are pure recall; consider adding 'why/how' or comparison questions.",
+                      "No hard questions; consider one analysis-level question."
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "metadata": {
+            "skill": "calibrate_quiz",
+            "agent": "Pedagogy Specialist"
+          }
+        }
+      }
+    }
+  ],
+  "trace": [
+    {
+      "ts": "2026-12-05T21:23:16+00:00",
+      "from": "Coordinator",
+      "to": "Team",
+      "type": "plan",
+      "content": "New job (initiated by n8n): notes + 6 questions on 'photosynthesis'. LLM mode: offline (rule-based)."
+    },
+    {
+      "ts": "2026-12-05T21:23:16+00:00",
+      "from": "Content Analyst",
+      "to": "RAG index",
+      "type": "retrieval",
+      "content": "Retrieved 7 chunks for topic 'photosynthesis'",
+      "data": {
+        "chunk_ids": [
+          "photosynthesis.md#c0",
+          "photosynthesis.md#c5",
+          "photosynthesis.md#c6",
+          "photosynthesis.md#c1",
+          "photosynthesis.md#c3",
+          "photosynthesis.md#c4",
+          "photosynthesis.md#c2"
+        ]
+      }
+    },
+    {
+      "ts": "2026-12-05T21:23:16+00:00",
+      "from": "Content Analyst",
+      "to": "Coordinator",
+      "type": "notes_draft",
+      "content": "Drafted notes (rule-based (offline mode)): 12 key concepts, 21 points, all with citations."
+    },
+    {
+      "ts": "2026-12-05T21:23:16+00:00",
+      "from": "Accuracy Reviewer",
+      "to": "Content Analyst",
+      "type": "notes_review",
+      "content": "Checked every note against its citation: 0 change(s) (0 citation fixes, 0 removals).",
+      "data": {
+        "changes": []
+      }
+    },
+    {
+      "ts": "2026-12-05T21:23:16+00:00",
+      "from": "Quiz Creator",
+      "to": "Accuracy Reviewer",
+      "type": "quiz_draft",
+      "content": "Here are 6 draft questions (rule-based (offline mode)). Please check them against the material.",
+      "data": {
+        "question_ids": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4",
+          "Q5",
+          "Q6"
+        ]
+      }
+    },
+    {
+      "ts": "2026-12-05T21:23:16+00:00",
+      "from": "Quiz Creator",
+      "to": "Accuracy Reviewer",
+      "type": "quiz_draft",
+      "content": "Q7 added from my general knowledge (not from the uploaded material)."
+    },
+    {
+      "ts": "2026-12-05T21:23:16+00:00",
+      "from": "Accuracy Reviewer",
+      "to": "Coordinator",
+      "type": "review",
+      "content": "Q1 round 1: SUPPORTED - Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+      "data": {
+        "grounding": 1.0
+      }
+    },
+    {
+      "ts": "2026-12-05T21:23:16+00:00",
+      "from": "Accuracy Reviewer",
+      "to": "Coordinator",
+      "type": "review",
+      "content": "Q2 round 1: SUPPORTED - Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+      "data": {
+        "grounding": 1.0
+      }
+    },
+    {
+      "ts": "2026-12-05T21:23:16+00:00",
+      "from": "Accuracy Reviewer",
+      "to": "Coordinator",
+      "type": "review",
+      "content": "Q3 round 1: SUPPORTED - Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+      "data": {
+        "grounding": 1.0
+      }
+    },
+    {
+      "ts": "2026-12-05T21:23:16+00:00",
+      "from": "Accuracy Reviewer",
+      "to": "Coordinator",
+      "type": "review",
+      "content": "Q4 round 1: SUPPORTED - Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+      "data": {
+        "grounding": 1.0
+      }
+    },
+    {
+      "ts": "2026-12-05T21:23:16+00:00",
+      "from": "Accuracy Reviewer",
+      "to": "Coordinator",
+      "type": "review",
+      "content": "Q5 round 1: SUPPORTED - Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+      "data": {
+        "grounding": 1.0
+      }
+    },
+    {
+      "ts": "2026-12-05T21:23:16+00:00",
+      "from": "Accuracy Reviewer",
+      "to": "Coordinator",
+      "type": "review",
+      "content": "Q6 round 1: SUPPORTED - Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+      "data": {
+        "grounding": 1.0
+      }
+    },
+    {
+      "ts": "2026-12-05T21:23:16+00:00",
+      "from": "Accuracy Reviewer",
+      "to": "Quiz Creator",
+      "type": "review",
+      "content": "Q7 round 1: UNSUPPORTED - No valid citation to the course material.",
+      "data": {
+        "grounding": 0.25
+      }
+    },
+    {
+      "ts": "2026-12-05T21:23:16+00:00",
+      "from": "Quiz Creator",
+      "to": "Accuracy Reviewer",
+      "type": "defend",
+      "content": "Q7: DEFEND - This is a well-known fact related to the topic, so students should know it."
+    },
+    {
+      "ts": "2026-12-05T21:23:16+00:00",
+      "from": "Accuracy Reviewer",
+      "to": "Quiz Creator",
+      "type": "review",
+      "content": "Q7 round 2: UNSUPPORTED - Defense rejected: it relies on outside knowledge, not on the course material. No valid citation to the course material.",
+      "data": {
+        "grounding": 0.25
+      }
+    },
+    {
+      "ts": "2026-12-05T21:23:16+00:00",
+      "from": "Quiz Creator",
+      "to": "Accuracy Reviewer",
+      "type": "revision",
+      "content": "Q7: REVISE - Rewrote the question so it is answered directly by photosynthesis.md#c2."
+    },
+    {
+      "ts": "2026-12-05T21:23:16+00:00",
+      "from": "Accuracy Reviewer",
+      "to": "Coordinator",
+      "type": "review",
+      "content": "Q7 round 3: SUPPORTED - Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+      "data": {
+        "grounding": 1.0
+      }
+    },
+    {
+      "ts": "2026-12-05T21:23:16+00:00",
+      "from": "Coordinator",
+      "to": "Team",
+      "type": "decision",
+      "content": "Review finished: 7 question(s) accepted, 0 removed in total."
+    },
+    {
+      "ts": "2026-12-05T21:23:16+00:00",
+      "from": "Coordinator",
+      "to": "Pedagogy Specialist (A2A)",
+      "type": "a2a_request",
+      "content": "message/send -> skill 'calibrate_quiz' with 7 questions",
+      "data": {
+        "url": "http://localhost:8001"
+      }
+    },
+    {
+      "ts": "2026-12-05T21:23:16+00:00",
+      "from": "Pedagogy Specialist (A2A)",
+      "to": "Coordinator",
+      "type": "a2a_response",
+      "content": "Rated 7 questions. Difficulty mix: {'easy': 6, 'medium': 1}. More than 60% of questions are pure recall; consider adding 'why/how' or comparison questions. No hard questions; consider one analysis-level question."
+    },
+    {
+      "ts": "2026-12-05T21:23:16+00:00",
+      "from": "Coordinator",
+      "to": "Quiz Creator",
+      "type": "decision",
+      "content": "Difficulty disagreement on 2 question(s) - specialist's rating adopted (domain-authority rule)."
+    },
+    {
+      "ts": "2026-12-05T21:23:16+00:00",
+      "from": "Coordinator",
+      "to": "Teacher",
+      "type": "approval_request",
+      "content": "Version 1 is ready: 7 questions, 2 conflict(s) resolved. Waiting for teacher approval - nothing is final yet."
+    },
+    {
+      "ts": "2026-12-05T21:23:18+00:00",
+      "from": "Teacher",
+      "to": "Coordinator",
+      "type": "rejection",
+      "content": "Rejected v1: Q1 only tests recall of a definition. Please replace it with a question about a different part of the material."
+    },
+    {
+      "ts": "2026-12-05T21:23:18+00:00",
+      "from": "Quiz Creator",
+      "to": "Accuracy Reviewer",
+      "type": "revision",
+      "content": "Q1: REVISE - Rewrote the question so it is answered directly by photosynthesis.md#c4."
+    },
+    {
+      "ts": "2026-12-05T21:23:18+00:00",
+      "from": "Accuracy Reviewer",
+      "to": "Coordinator",
+      "type": "review",
+      "content": "Q1 round 1: SUPPORTED - Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+      "data": {
+        "grounding": 1.0
+      }
+    },
+    {
+      "ts": "2026-12-05T21:23:18+00:00",
+      "from": "Coordinator",
+      "to": "Team",
+      "type": "decision",
+      "content": "Review finished: 1 question(s) accepted, 0 removed in total."
+    },
+    {
+      "ts": "2026-12-05T21:23:18+00:00",
+      "from": "Coordinator",
+      "to": "Pedagogy Specialist (A2A)",
+      "type": "a2a_request",
+      "content": "message/send -> skill 'calibrate_quiz' with 7 questions",
+      "data": {
+        "url": "http://localhost:8001"
+      }
+    },
+    {
+      "ts": "2026-12-05T21:23:18+00:00",
+      "from": "Pedagogy Specialist (A2A)",
+      "to": "Coordinator",
+      "type": "a2a_response",
+      "content": "Rated 7 questions. Difficulty mix: {'easy': 6, 'medium': 1}. More than 60% of questions are pure recall; consider adding 'why/how' or comparison questions. No hard questions; consider one analysis-level question."
+    },
+    {
+      "ts": "2026-12-05T21:23:18+00:00",
+      "from": "Coordinator",
+      "to": "Quiz Creator",
+      "type": "decision",
+      "content": "Difficulty disagreement on 3 question(s) - specialist's rating adopted (domain-authority rule)."
+    },
+    {
+      "ts": "2026-12-05T21:23:18+00:00",
+      "from": "Coordinator",
+      "to": "Teacher",
+      "type": "approval_request",
+      "content": "Version 2 is ready: 7 questions, 4 conflict(s) resolved. Waiting for teacher approval - nothing is final yet."
+    },
+    {
+      "ts": "2026-12-05T21:23:20+00:00",
+      "from": "Teacher",
+      "to": "Coordinator",
+      "type": "approval",
+      "content": "Approved v2. Approved after revision. Good citations."
+    },
+    {
+      "ts": "2026-12-05T21:23:20+00:00",
+      "from": "n8n",
+      "to": "Coordinator",
+      "type": "stored",
+      "content": "n8n stored the approved pack and emailed teacher.demo@example.com: {\"stored\": true, \"file\": \"/home/node/.n8n-files/approved/run-3fe748f4-v2.json\", \"stored_at\": \"2026-12-05T21:23:20.120Z\", \"email_sent_to\": \"teacher.demo@example.com\"}"
+    }
+  ],
+  "teacher_decisions": [
+    {
+      "ts": "2026-12-05T21:23:18+00:00",
+      "version": 1,
+      "decision": "rejected",
+      "teacher": "Priyanshi Raj (acting as teacher)",
+      "comments": "Q1 only tests recall of a definition. Please replace it with a question about a different part of the material.",
+      "mode": "revise",
+      "question_ids": [
+        "Q1"
+      ]
+    },
+    {
+      "ts": "2026-12-05T21:23:20+00:00",
+      "version": 2,
+      "decision": "approved",
+      "teacher": "Priyanshi Raj (acting as teacher)",
+      "comments": "Approved after revision. Good citations."
+    }
+  ],
+  "history": [
+    {
+      "version": 1,
+      "questions": [
+        {
+          "question": "Which of the following best describes Photosynthesis?",
+          "options": [
+            "the second stage of photosynthesis and it takes place in the stroma",
+            "the organelle in plant cells where photosynthesis takes place",
+            "the process by which green plants, algae and some bacteria use light energy to make glucose from carbon...",
+            "the factor that is in shortest supply and therefore controls the rate of photosynthesis"
+          ],
+          "answer_index": 2,
+          "explanation": "The material states: Photosynthesis is the process by which green plants, algae and some bacteria use light energy to make glucose from carbon dioxide and water.",
+          "citations": [
+            "photosynthesis.md#c0"
+          ],
+          "proposed_difficulty": "easy",
+          "id": "Q1",
+          "origin": "material",
+          "review": {
+            "question_id": "Q1",
+            "round": 1,
+            "verdict": "supported",
+            "reason": "Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+            "suggested_fix": "",
+            "grounding_score": 1.0,
+            "cited_grounding": 1.0,
+            "best_evidence": "photosynthesis.md#c0",
+            "evidence_ids": [
+              "photosynthesis.md#c0",
+              "photosynthesis.md#c4",
+              "photosynthesis.md#c3",
+              "photosynthesis.md#c1"
+            ],
+            "method": "grounding score"
+          },
+          "bloom_level": "remember",
+          "difficulty": "easy",
+          "specialist": {
+            "id": "Q1",
+            "bloom_level": "remember",
+            "difficulty": "easy",
+            "difficulty_score": 1,
+            "flags": [],
+            "rationale": "Bloom level 'remember' (base difficulty 1)"
+          }
+        },
+        {
+          "question": "Which of the following best describes Chloroplast?",
+          "options": [
+            "the energy-carrying molecule of the cell",
+            "the opposite process: it breaks down glucose to release energy, uses oxygen and gives off carbon dioxide and...",
+            "the factor that is in shortest supply and therefore controls the rate of photosynthesis",
+            "the organelle in plant cells where photosynthesis takes place"
+          ],
+          "answer_index": 3,
+          "explanation": "The material states: Chloroplast is the organelle in plant cells where photosynthesis takes place.",
+          "citations": [
+            "photosynthesis.md#c0"
+          ],
+          "proposed_difficulty": "easy",
+          "id": "Q1",
+          "origin": "material",
+          "review": {
+            "question_id": "Q2",
+            "round": 1,
+            "verdict": "supported",
+            "reason": "Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+            "suggested_fix": "",
+            "grounding_score": 1.0,
+            "cited_grounding": 1.0,
+            "best_evidence": "photosynthesis.md#c0",
+            "evidence_ids": [
+              "photosynthesis.md#c0",
+              "photosynthesis.md#c1",
+              "photosynthesis.md#c3",
+              "photosynthesis.md#c4"
+            ],
+            "method": "grounding score"
+          },
+          "bloom_level": "remember",
+          "difficulty": "easy",
+          "specialist": {
+            "id": "Q1",
+            "bloom_level": "remember",
+            "difficulty": "easy",
+            "difficulty_score": 1,
+            "flags": [],
+            "rationale": "Bloom level 'remember' (base difficulty 1)"
+          }
+        },
+        {
+          "question": "Which of the following best describes Limiting factor?",
+          "options": [
+            "the organelle in plant cells where photosynthesis takes place",
+            "the second stage of photosynthesis and it takes place in the stroma",
+            "the factor that is in shortest supply and therefore controls the rate of photosynthesis",
+            "the process by which green plants, algae and some bacteria use light energy to make glucose from carbon..."
+          ],
+          "answer_index": 2,
+          "explanation": "The material states: Limiting factor is the factor that is in shortest supply and therefore controls the rate of photosynthesis.",
+          "citations": [
+            "photosynthesis.md#c5"
+          ],
+          "proposed_difficulty": "easy",
+          "id": "Q2",
+          "origin": "material",
+          "review": {
+            "question_id": "Q3",
+            "round": 1,
+            "verdict": "supported",
+            "reason": "Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+            "suggested_fix": "",
+            "grounding_score": 1.0,
+            "cited_grounding": 1.0,
+            "best_evidence": "photosynthesis.md#c5",
+            "evidence_ids": [
+              "photosynthesis.md#c5",
+              "photosynthesis.md#c4",
+              "photosynthesis.md#c6",
+              "computer_networks_tcp_ip.md#c4"
+            ],
+            "method": "grounding score"
+          },
+          "bloom_level": "remember",
+          "difficulty": "easy",
+          "specialist": {
+            "id": "Q2",
+            "bloom_level": "remember",
+            "difficulty": "easy",
+            "difficulty_score": 1,
+            "flags": [],
+            "rationale": "Bloom level 'remember' (base difficulty 1)"
+          }
+        },
+        {
+          "question": "Which of the following best describes Cellular respiration?",
+          "options": [
+            "a flattened membrane sac inside the chloroplast where the light-dependent reactions occur",
+            "the energy-carrying molecule of the cell",
+            "the opposite process: it breaks down glucose to release energy, uses oxygen and gives off carbon dioxide and...",
+            "the second stage of photosynthesis and it takes place in the stroma"
+          ],
+          "answer_index": 2,
+          "explanation": "The material states: Cellular respiration is the opposite process: it breaks down glucose to release energy, uses oxygen and gives off carbon dioxide and water.",
+          "citations": [
+            "photosynthesis.md#c6"
+          ],
+          "proposed_difficulty": "easy",
+          "id": "Q3",
+          "origin": "material",
+          "review": {
+            "question_id": "Q4",
+            "round": 1,
+            "verdict": "supported",
+            "reason": "Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+            "suggested_fix": "",
+            "grounding_score": 1.0,
+            "cited_grounding": 1.0,
+            "best_evidence": "photosynthesis.md#c6",
+            "evidence_ids": [
+              "photosynthesis.md#c6",
+              "photosynthesis.md#c5",
+              "photosynthesis.md#c3",
+              "photosynthesis.md#c0"
+            ],
+            "method": "grounding score"
+          },
+          "bloom_level": "remember",
+          "difficulty": "easy",
+          "specialist": {
+            "id": "Q3",
+            "bloom_level": "remember",
+            "difficulty": "easy",
+            "difficulty_score": 1,
+            "flags": [],
+            "rationale": "Bloom level 'remember' (base difficulty 1)"
+          }
+        },
+        {
+          "question": "Fill in the blank: Temperature affects the rate because the _____ is controlled by enzymes.",
+          "options": [
+            "Calvin cycle",
+            "Cellular respiration",
+            "Photolysis",
+            "Limiting factor"
+          ],
+          "answer_index": 0,
+          "explanation": "From the material: \"Temperature affects the rate because the Calvin cycle is controlled by enzymes.\"",
+          "citations": [
+            "photosynthesis.md#c5"
+          ],
+          "proposed_difficulty": "medium",
+          "id": "Q4",
+          "origin": "material",
+          "review": {
+            "question_id": "Q5",
+            "round": 1,
+            "verdict": "supported",
+            "reason": "Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+            "suggested_fix": "",
+            "grounding_score": 1.0,
+            "cited_grounding": 1.0,
+            "best_evidence": "photosynthesis.md#c5",
+            "evidence_ids": [
+              "photosynthesis.md#c5",
+              "photosynthesis.md#c4",
+              "photosynthesis.md#c3",
+              "photosynthesis.md#c1"
+            ],
+            "method": "grounding score"
+          },
+          "bloom_level": "understand",
+          "difficulty": "medium",
+          "specialist": {
+            "id": "Q4",
+            "bloom_level": "understand",
+            "difficulty": "medium",
+            "difficulty_score": 2,
+            "flags": [],
+            "rationale": "Bloom level 'understand' (base difficulty 2)"
+          }
+        },
+        {
+          "question": "Fill in the blank: A _____ is a flattened membrane sac inside the chloroplast where the light-dependent reactions occur.",
+          "options": [
+            "Calvin cycle",
+            "Cellular respiration",
+            "Thylakoid",
+            "ATP"
+          ],
+          "answer_index": 2,
+          "explanation": "From the material: \"A thylakoid is a flattened membrane sac inside the chloroplast where the light-dependent reactions occur.\"",
+          "citations": [
+            "photosynthesis.md#c1"
+          ],
+          "proposed_difficulty": "medium",
+          "id": "Q5",
+          "origin": "material",
+          "review": {
+            "question_id": "Q6",
+            "round": 1,
+            "verdict": "supported",
+            "reason": "Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+            "suggested_fix": "",
+            "grounding_score": 1.0,
+            "cited_grounding": 1.0,
+            "best_evidence": "photosynthesis.md#c1",
+            "evidence_ids": [
+              "photosynthesis.md#c1",
+              "photosynthesis.md#c2",
+              "photosynthesis.md#c0",
+              "photosynthesis.md#c4"
+            ],
+            "method": "grounding score"
+          },
+          "bloom_level": "remember",
+          "difficulty": "easy",
+          "specialist": {
+            "id": "Q5",
+            "bloom_level": "remember",
+            "difficulty": "easy",
+            "difficulty_score": 1,
+            "flags": [],
+            "rationale": "Bloom level 'remember' (base difficulty 1)"
+          }
+        },
+        {
+          "question": "Fill in the blank: When _____ close on hot days to save water, less carbon dioxide can enter the leaf.",
+          "options": [
+            "Photolysis",
+            "Light-dependent reactions",
+            "Photosynthesis",
+            "Stomata"
+          ],
+          "answer_index": 3,
+          "explanation": "From the material: \"When stomata close on hot days to save water, less carbon dioxide can enter the leaf.\"",
+          "citations": [
+            "photosynthesis.md#c2"
+          ],
+          "proposed_difficulty": "medium",
+          "id": "Q6",
+          "origin": "material",
+          "revision": 1,
+          "review": {
+            "question_id": "Q7",
+            "round": 3,
+            "verdict": "supported",
+            "reason": "Answer found in cited chunk(s) (grounding 1.00 >= 0.45).",
+            "suggested_fix": "",
+            "grounding_score": 1.0,
+            "cited_grounding": 1.0,
+            "best_evidence": "photosynthesis.md#c2",
+            "evidence_ids": [
+              "photosynthesis.md#c2",
+              "photosynthesis.md#c0",
+              "photosynthesis.md#c6",
+              "photosynthesis.md#c3"
+            ],
+            "method": "grounding score"
+          },
+          "bloom_level": "remember",
+          "difficulty": "easy",
+          "specialist": {
+            "id": "Q6",
+            "bloom_level": "remember",
+            "difficulty": "easy",
+            "difficulty_score": 1,
+            "flags": [],
+            "rationale": "Bloom level 'remember' (base difficulty 1)"
+          }
+        }
+      ],
+      "notes": {
+        "title": "Study notes: photosynthesis",
+        "summary": "Notes built from 7 retrieved passages of photosynthesis.md.",
+        "learning_objectives": [
+          "Explain Photosynthesis",
+          "Explain Chloroplast",
+          "Explain Limiting factor",
+          "Explain Cellular respiration"
+        ],
+        "key_concepts": [
+          {
+            "term": "Photosynthesis",
+            "definition": "the process by which green plants, algae and some bacteria use light energy to make glucose from carbon dioxide and water",
+            "citations": [
+              "photosynthesis.md#c0"
+            ]
+          },
+          {
+            "term": "Chloroplast",
+            "definition": "the organelle in plant cells where photosynthesis takes place",
+            "citations": [
+              "photosynthesis.md#c0"
+            ]
+          },
+          {
+            "term": "Limiting factor",
+            "definition": "the factor that is in shortest supply and therefore controls the rate of photosynthesis",
+            "citations": [
+              "photosynthesis.md#c5"
+            ]
+          },
+          {
+            "term": "Cellular respiration",
+            "definition": "the opposite process: it breaks down glucose to release energy, uses oxygen and gives off carbon dioxide and water",
+            "citations": [
+              "photosynthesis.md#c6"
+            ]
+          },
+          {
+            "term": "Thylakoid",
+            "definition": "a flattened membrane sac inside the chloroplast where the light-dependent reactions occur",
+            "citations": [
+              "photosynthesis.md#c1"
+            ]
+          },
+          {
+            "term": "Stroma",
+            "definition": "the fluid that surrounds the thylakoids, and it is where the Calvin cycle takes place",
+            "citations": [
+              "photosynthesis.md#c1"
+            ]
+          },
+          {
+            "term": "Chlorophyll",
+            "definition": "the green pigment that absorbs light energy for photosynthesis",
+            "citations": [
+              "photosynthesis.md#c1"
+            ]
+          },
+          {
+            "term": "Carotenoids",
+            "definition": "accessory pigments that absorb blue-green light and protect chlorophyll from damage by strong light",
+            "citations": [
+              "photosynthesis.md#c1"
+            ]
+          },
+          {
+            "term": "Photolysis",
+            "definition": "the splitting of water using light energy, and it releases oxygen, protons and electrons",
+            "citations": [
+              "photosynthesis.md#c3"
+            ]
+          },
+          {
+            "term": "ATP",
+            "definition": "the energy-carrying molecule of the cell",
+            "citations": [
+              "photosynthesis.md#c3"
+            ]
+          },
+          {
+            "term": "NADPH",
+            "definition": "a carrier molecule that brings high-energy electrons to the Calvin cycle",
+            "citations": [
+              "photosynthesis.md#c3"
+            ]
+          },
+          {
+            "term": "Calvin cycle",
+            "definition": "the second stage of photosynthesis and it takes place in the stroma",
+            "citations": [
+              "photosynthesis.md#c3"
+            ]
+          }
+        ],
+        "sections": [
+          {
+            "heading": "Unit 3: Photosynthesis (Biology, Class Notes). (photosynthesis.md)",
+            "points": [
+              {
+                "text": "Photosynthesis is the process by which green plants, algae and some bacteria use light energy to make glucose from carbon dioxide and water.",
+                "citations": [
+                  "photosynthesis.md#c0"
+                ]
+              },
+              {
+                "text": "The chloroplast is the organelle in plant cells where photosynthesis takes place.",
+                "citations": [
+                  "photosynthesis.md#c0"
+                ]
+              },
+              {
+                "text": "Photosynthesis is the main way energy from the Sun enters food chains on Earth.",
+                "citations": [
+                  "photosynthesis.md#c0"
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "Chloroplasts are found mostly in the mesophyll cells of leaves. (photosynthesis.md)",
+            "points": [
+              {
+                "text": "Chlorophyll is the green pigment that absorbs light energy for photosynthesis.",
+                "citations": [
+                  "photosynthesis.md#c1"
+                ]
+              },
+              {
+                "text": "Chlorophyll absorbs mainly red and blue light and reflects green light, which is why leaves look green.",
+                "citations": [
+                  "photosynthesis.md#c1"
+                ]
+              },
+              {
+                "text": "Carotenoids are accessory pigments that absorb blue-green light and protect chlorophyll from damage by strong light.",
+                "citations": [
+                  "photosynthesis.md#c1"
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "Stomata are tiny pores on the surface of leaves that let carbon... (photosynthesis.md)",
+            "points": [
+              {
+                "text": "In this stage, light energy splits water molecules.",
+                "citations": [
+                  "photosynthesis.md#c2"
+                ]
+              },
+              {
+                "text": "Photolysis is the splitting of water using light energy, and it releases oxygen, protons and electrons.",
+                "citations": [
+                  "photosynthesis.md#c2"
+                ]
+              },
+              {
+                "text": "Stomata are tiny pores on the surface of leaves that let carbon dioxide enter and oxygen leave.",
+                "citations": [
+                  "photosynthesis.md#c2"
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "The electrons move along an electron transport chain, and their... (photosynthesis.md)",
+            "points": [
+              {
+                "text": "The Calvin cycle is the second stage of photosynthesis and it takes place in the stroma.",
+                "citations": [
+                  "photosynthesis.md#c3"
+                ]
+              },
+              {
+                "text": "All of the oxygen given off by plants comes from the water that is split in photolysis, not from carbon dioxide.",
+                "citations": [
+                  "photosynthesis.md#c3"
+                ]
+              },
+              {
+                "text": "NADPH is a carrier molecule that brings high-energy electrons to the Calvin cycle.",
+                "citations": [
+                  "photosynthesis.md#c3"
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "Calvin cycle is the second stage of photosynthesis and it takes... (photosynthesis.md)",
+            "points": [
+              {
+                "text": "Calvin cycle is the second stage of photosynthesis and it takes place in the stroma.",
+                "citations": [
+                  "photosynthesis.md#c4"
+                ]
+              },
+              {
+                "text": "RuBisCO is the enzyme that fixes carbon dioxide in the Calvin cycle.",
+                "citations": [
+                  "photosynthesis.md#c4"
+                ]
+              },
+              {
+                "text": "It does not need light directly, but it uses the ATP and NADPH made in the light-dependent reactions.",
+                "citations": [
+                  "photosynthesis.md#c4"
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "A limiting factor is the factor that is in shortest supply and... (photosynthesis.md)",
+            "points": [
+              {
+                "text": "The three main limiting factors are light intensity, carbon dioxide concentration and temperature.",
+                "citations": [
+                  "photosynthesis.md#c5"
+                ]
+              },
+              {
+                "text": "When light intensity increases, the rate of photosynthesis rises until another factor becomes limiting.",
+                "citations": [
+                  "photosynthesis.md#c5"
+                ]
+              },
+              {
+                "text": "Photosynthesis produces the oxygen that most living organisms need for aerobic respiration.",
+                "citations": [
+                  "photosynthesis.md#c5"
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "It also removes carbon dioxide from the atmosphere, which helps to... (photosynthesis.md)",
+            "points": [
+              {
+                "text": "Farmers in greenhouses raise carbon dioxide levels and use artificial lighting to increase crop yield, because they are removing limiting factors.",
+                "citations": [
+                  "photosynthesis.md#c6"
+                ]
+              },
+              {
+                "text": "Cellular respiration is the opposite process: it breaks down glucose to release energy, uses oxygen and gives off carbon dioxide and water.",
+                "citations": [
+                  "photosynthesis.md#c6"
+                ]
+              },
+              {
+                "text": "It also removes carbon dioxide from the atmosphere, which helps to regulate the climate.",
+                "citations": [
+                  "photosynthesis.md#c6"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "final": {
+    "run_id": "run-3fe748f4",
+    "version": 2,
+    "status": "approved",
+    "approved_by": "Priyanshi Raj (acting as teacher)",
+    "approved_at": "2026-12-05T21:23:20+00:00",
+    "teacher_comments": "Approved after revision. Good citations.",
+    "topic": "photosynthesis",
+    "generated_by": "Study Material & Quiz Generator (Priyanshi Raj)",
+    "llm_mode": "offline (rule-based)",
+    "notes": {
+      "title": "Study notes: photosynthesis",
+      "summary": "Notes built from 7 retrieved passages of photosynthesis.md.",
+      "learning_objectives": [
+        "Explain Photosynthesis",
+        "Explain Chloroplast",
+        "Explain Limiting factor",
+        "Explain Cellular respiration"
+      ],
+      "key_concepts": [
+        {
+          "term": "Photosynthesis",
+          "definition": "the process by which green plants, algae and some bacteria use light energy to make glucose from carbon dioxide and water",
+          "citations": [
+            "photosynthesis.md#c0"
+          ]
+        },
+        {
+          "term": "Chloroplast",
+          "definition": "the organelle in plant cells where photosynthesis takes place",
+          "citations": [
+            "photosynthesis.md#c0"
+          ]
+        },
+        {
+          "term": "Limiting factor",
+          "definition": "the factor that is in shortest supply and therefore controls the rate of photosynthesis",
+          "citations": [
+            "photosynthesis.md#c5"
+          ]
+        },
+        {
+          "term": "Cellular respiration",
+          "definition": "the opposite process: it breaks down glucose to release energy, uses oxygen and gives off carbon dioxide and water",
+          "citations": [
+            "photosynthesis.md#c6"
+          ]
+        },
+        {
+          "term": "Thylakoid",
+          "definition": "a flattened membrane sac inside the chloroplast where the light-dependent reactions occur",
+          "citations": [
+            "photosynthesis.md#c1"
+          ]
+        },
+        {
+          "term": "Stroma",
+          "definition": "the fluid that surrounds the thylakoids, and it is where the Calvin cycle takes place",
+          "citations": [
+            "photosynthesis.md#c1"
+          ]
+        },
+        {
+          "term": "Chlorophyll",
+          "definition": "the green pigment that absorbs light energy for photosynthesis",
+          "citations": [
+            "photosynthesis.md#c1"
+          ]
+        },
+        {
+          "term": "Carotenoids",
+          "definition": "accessory pigments that absorb blue-green light and protect chlorophyll from damage by strong light",
+          "citations": [
+            "photosynthesis.md#c1"
+          ]
+        },
+        {
+          "term": "Photolysis",
+          "definition": "the splitting of water using light energy, and it releases oxygen, protons and electrons",
+          "citations": [
+            "photosynthesis.md#c3"
+          ]
+        },
+        {
+          "term": "ATP",
+          "definition": "the energy-carrying molecule of the cell",
+          "citations": [
+            "photosynthesis.md#c3"
+          ]
+        },
+        {
+          "term": "NADPH",
+          "definition": "a carrier molecule that brings high-energy electrons to the Calvin cycle",
+          "citations": [
+            "photosynthesis.md#c3"
+          ]
+        },
+        {
+          "term": "Calvin cycle",
+          "definition": "the second stage of photosynthesis and it takes place in the stroma",
+          "citations": [
+            "photosynthesis.md#c3"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Unit 3: Photosynthesis (Biology, Class Notes). (photosynthesis.md)",
+          "points": [
+            {
+              "text": "Photosynthesis is the process by which green plants, algae and some bacteria use light energy to make glucose from carbon dioxide and water.",
+              "citations": [
+                "photosynthesis.md#c0"
+              ]
+            },
+            {
+              "text": "The chloroplast is the organelle in plant cells where photosynthesis takes place.",
+              "citations": [
+                "photosynthesis.md#c0"
+              ]
+            },
+            {
+              "text": "Photosynthesis is the main way energy from the Sun enters food chains on Earth.",
+              "citations": [
+                "photosynthesis.md#c0"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Chloroplasts are found mostly in the mesophyll cells of leaves. (photosynthesis.md)",
+          "points": [
+            {
+              "text": "Chlorophyll is the green pigment that absorbs light energy for photosynthesis.",
+              "citations": [
+                "photosynthesis.md#c1"
+              ]
+            },
+            {
+              "text": "Chlorophyll absorbs mainly red and blue light and reflects green light, which is why leaves look green.",
+              "citations": [
+                "photosynthesis.md#c1"
+              ]
+            },
+            {
+              "text": "Carotenoids are accessory pigments that absorb blue-green light and protect chlorophyll from damage by strong light.",
+              "citations": [
+                "photosynthesis.md#c1"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stomata are tiny pores on the surface of leaves that let carbon... (photosynthesis.md)",
+          "points": [
+            {
+              "text": "In this stage, light energy splits water molecules.",
+              "citations": [
+                "photosynthesis.md#c2"
+              ]
+            },
+            {
+              "text": "Photolysis is the splitting of water using light energy, and it releases oxygen, protons and electrons.",
+              "citations": [
+                "photosynthesis.md#c2"
+              ]
+            },
+            {
+              "text": "Stomata are tiny pores on the surface of leaves that let carbon dioxide enter and oxygen leave.",
+              "citations": [
+                "photosynthesis.md#c2"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "The electrons move along an electron transport chain, and their... (photosynthesis.md)",
+          "points": [
+            {
+              "text": "The Calvin cycle is the second stage of photosynthesis and it takes place in the stroma.",
+              "citations": [
+                "photosynthesis.md#c3"
+              ]
+            },
+            {
+              "text": "All of the oxygen given off by plants comes from the water that is split in photolysis, not from carbon dioxide.",
+              "citations": [
+                "photosynthesis.md#c3"
+              ]
+            },
+            {
+              "text": "NADPH is a carrier molecule that brings high-energy electrons to the Calvin cycle.",
+              "citations": [
+                "photosynthesis.md#c3"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Calvin cycle is the second stage of photosynthesis and it takes... (photosynthesis.md)",
+          "points": [
+            {
+              "text": "Calvin cycle is the second stage of photosynthesis and it takes place in the stroma.",
+              "citations": [
+                "photosynthesis.md#c4"
+              ]
+            },
+            {
+              "text": "RuBisCO is the enzyme that fixes carbon dioxide in the Calvin cycle.",
+              "citations": [
+                "photosynthesis.md#c4"
+              ]
+            },
+            {
+              "text": "It does not need light directly, but it uses the ATP and NADPH made in the light-dependent reactions.",
+              "citations": [
+                "photosynthesis.md#c4"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "A limiting factor is the factor that is in shortest supply and... (photosynthesis.md)",
+          "points": [
+            {
+              "text": "The three main limiting factors are light intensity, carbon dioxide concentration and temperature.",
+              "citations": [
+                "photosynthesis.md#c5"
+              ]
+            },
+            {
+              "text": "When light intensity increases, the rate of photosynthesis rises until another factor becomes limiting.",
+              "citations": [
+                "photosynthesis.md#c5"
+              ]
+            },
+            {
+              "text": "Photosynthesis produces the oxygen that most living organisms need for aerobic respiration.",
+              "citations": [
+                "photosynthesis.md#c5"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "It also removes carbon dioxide from the atmosphere, which helps to... (photosynthesis.md)",
+          "points": [
+            {
+              "text": "Farmers in greenhouses raise carbon dioxide levels and use artificial lighting to increase crop yield, because they are removing limiting factors.",
+              "citations": [
+                "photosynthesis.md#c6"
+              ]
+            },
+            {
+              "text": "Cellular respiration is the opposite process: it breaks down glucose to release energy, uses oxygen and gives off carbon dioxide and water.",
+              "citations": [
+                "photosynthesis.md#c6"
+              ]
+            },
+            {
+              "text": "It also removes carbon dioxide from the atmosphere, which helps to regulate the climate.",
+              "citations": [
+                "photosynthesis.md#c6"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "Q1",
+        "question": "Which of the following best describes Chloroplast?",
+        "options": [
+          "the energy-carrying molecule of the cell",
+          "the opposite process: it breaks down glucose to release energy, uses oxygen and gives off carbon dioxide and...",
+          "the factor that is in shortest supply and therefore controls the rate of photosynthesis",
+          "the organelle in plant cells where photosynthesis takes place"
+        ],
+        "answer_index": 3,
+        "explanation": "The material states: Chloroplast is the organelle in plant cells where photosynthesis takes place.",
+        "citations": [
+          "photosynthesis.md#c0"
+        ],
+        "difficulty": "easy",
+        "bloom_level": "remember",
+        "warning": null
+      },
+      {
+        "id": "Q2",
+        "question": "Which of the following best describes Limiting factor?",
+        "options": [
+          "the organelle in plant cells where photosynthesis takes place",
+          "the second stage of photosynthesis and it takes place in the stroma",
+          "the factor that is in shortest supply and therefore controls the rate of photosynthesis",
+          "the process by which green plants, algae and some bacteria use light energy to make glucose from carbon..."
+        ],
+        "answer_index": 2,
+        "explanation": "The material states: Limiting factor is the factor that is in shortest supply and therefore controls the rate of photosynthesis.",
+        "citations": [
+          "photosynthesis.md#c5"
+        ],
+        "difficulty": "easy",
+        "bloom_level": "remember",
+        "warning": null
+      },
+      {
+        "id": "Q3",
+        "question": "Which of the following best describes Cellular respiration?",
+        "options": [
+          "a flattened membrane sac inside the chloroplast where the light-dependent reactions occur",
+          "the energy-carrying molecule of the cell",
+          "the opposite process: it breaks down glucose to release energy, uses oxygen and gives off carbon dioxide and...",
+          "the second stage of photosynthesis and it takes place in the stroma"
+        ],
+        "answer_index": 2,
+        "explanation": "The material states: Cellular respiration is the opposite process: it breaks down glucose to release energy, uses oxygen and gives off carbon dioxide and water.",
+        "citations": [
+          "photosynthesis.md#c6"
+        ],
+        "difficulty": "easy",
+        "bloom_level": "remember",
+        "warning": null
+      },
+      {
+        "id": "Q4",
+        "question": "Fill in the blank: Temperature affects the rate because the _____ is controlled by enzymes.",
+        "options": [
+          "Calvin cycle",
+          "Cellular respiration",
+          "Photolysis",
+          "Limiting factor"
+        ],
+        "answer_index": 0,
+        "explanation": "From the material: \"Temperature affects the rate because the Calvin cycle is controlled by enzymes.\"",
+        "citations": [
+          "photosynthesis.md#c5"
+        ],
+        "difficulty": "medium",
+        "bloom_level": "understand",
+        "warning": null
+      },
+      {
+        "id": "Q5",
+        "question": "Fill in the blank: A _____ is a flattened membrane sac inside the chloroplast where the light-dependent reactions occur.",
+        "options": [
+          "Calvin cycle",
+          "Cellular respiration",
+          "Thylakoid",
+          "ATP"
+        ],
+        "answer_index": 2,
+        "explanation": "From the material: \"A thylakoid is a flattened membrane sac inside the chloroplast where the light-dependent reactions occur.\"",
+        "citations": [
+          "photosynthesis.md#c1"
+        ],
+        "difficulty": "easy",
+        "bloom_level": "remember",
+        "warning": null
+      },
+      {
+        "id": "Q6",
+        "question": "Fill in the blank: When _____ close on hot days to save water, less carbon dioxide can enter the leaf.",
+        "options": [
+          "Photolysis",
+          "Light-dependent reactions",
+          "Photosynthesis",
+          "Stomata"
+        ],
+        "answer_index": 3,
+        "explanation": "From the material: \"When stomata close on hot days to save water, less carbon dioxide can enter the leaf.\"",
+        "citations": [
+          "photosynthesis.md#c2"
+        ],
+        "difficulty": "easy",
+        "bloom_level": "remember",
+        "warning": null
+      },
+      {
+        "id": "Q7",
+        "question": "Fill in the blank: Calvin cycle is the second stage of photosynthesis and it takes place in the _____.",
+        "options": [
+          "Photolysis",
+          "Calvin cycle",
+          "ATP",
+          "Stroma"
+        ],
+        "answer_index": 3,
+        "explanation": "From the material: \"Calvin cycle is the second stage of photosynthesis and it takes place in the stroma.\"",
+        "citations": [
+          "photosynthesis.md#c4"
+        ],
+        "difficulty": "easy",
+        "bloom_level": "remember",
+        "warning": null
+      }
+    ],
+    "sources": [
+      {
+        "id": "photosynthesis.md#c0",
+        "document": "photosynthesis.md",
+        "page": null,
+        "excerpt": "Unit 3: Photosynthesis (Biology, Class Notes). Prepared as sample course material for the Study Material & Quiz Generator (Priyanshi Raj). 1. What is photosynthesis?. Photosynthesis is the process by which green plants, algae and some bacte..."
+      },
+      {
+        "id": "photosynthesis.md#c1",
+        "document": "photosynthesis.md",
+        "page": null,
+        "excerpt": "The chloroplast is the organelle in plant cells where photosynthesis takes place. Chloroplasts are found mostly in the mesophyll cells of leaves. Each chloroplast has two membranes and contains stacks of flattened sacs. A thylakoid is a fla..."
+      },
+      {
+        "id": "photosynthesis.md#c2",
+        "document": "photosynthesis.md",
+        "page": null,
+        "excerpt": "blue light and reflects green light, which is why leaves look green. Carotenoids are accessory pigments that absorb blue-green light and protect chlorophyll from damage by strong light. Stomata are tiny pores on the surface of leaves that l..."
+      },
+      {
+        "id": "photosynthesis.md#c3",
+        "document": "photosynthesis.md",
+        "page": null,
+        "excerpt": "this stage, light energy splits water molecules. Photolysis is the splitting of water using light energy, and it releases oxygen, protons and electrons. The electrons move along an electron transport chain, and their energy is used to make ..."
+      },
+      {
+        "id": "photosynthesis.md#c4",
+        "document": "photosynthesis.md",
+        "page": null,
+        "excerpt": "Calvin cycle is the second stage of photosynthesis and it takes place in the stroma. It does not need light directly, but it uses the ATP and NADPH made in the light-dependent reactions. Carbon fixation is the step in which carbon dioxide i..."
+      },
+      {
+        "id": "photosynthesis.md#c5",
+        "document": "photosynthesis.md",
+        "page": null,
+        "excerpt": "must turn six times to make one molecule of glucose. 5. Limiting factors. A limiting factor is the factor that is in shortest supply and therefore controls the rate of photosynthesis. The three main limiting factors are light intensity, car..."
+      },
+      {
+        "id": "photosynthesis.md#c6",
+        "document": "photosynthesis.md",
+        "page": null,
+        "excerpt": "photosynthesis matters. Photosynthesis produces the oxygen that most living organisms need for aerobic respiration. It also removes carbon dioxide from the atmosphere, which helps to regulate the climate. Cellular respiration is the opposit..."
+      }
+    ],
+    "conflicts_resolved": [
+      {
+        "id": "C1",
+        "type": "unsupported_question",
+        "resolution": "Resolved in round 3: the revised question is supported by photosynthesis.md#c2.",
+        "outcome": "revised"
+      },
+      {
+        "id": "C2",
+        "type": "difficulty_disagreement",
+        "resolution": "Adopted the specialist's difficulty for 2 question(s).",
+        "outcome": "specialist_wins"
+      },
+      {
+        "id": "C3",
+        "type": "teacher_override",
+        "resolution": "Revision requested",
+        "outcome": "revise"
+      },
+      {
+        "id": "C4",
+        "type": "difficulty_disagreement",
+        "resolution": "Adopted the specialist's difficulty for 3 question(s).",
+        "outcome": "specialist_wins"
+      }
+    ],
+    "removed_questions": []
+  },
+  "n8n": {
+    "approved_delivery": {
+      "ts": "2026-12-05T21:23:20+00:00",
+      "ok": true,
+      "response": {
+        "stored": true,
+        "file": "/home/node/.n8n-files/approved/run-3fe748f4-v2.json",
+        "stored_at": "2026-12-05T21:23:20.120Z",
+        "email_sent_to": "teacher.demo@example.com"
+      }
+    }
+  },
+  "errors": [],
+  "specialist_recommendations": [
+    "More than 60% of questions are pure recall; consider adding 'why/how' or comparison questions.",
+    "No hard questions; consider one analysis-level question."
+  ]
+}

@@ -1,0 +1,18 @@
+# secrets - never commit
+.env
+*.env
+!.env.example
+# runtime data
+data/
+n8n/approved_output/*
+!n8n/approved_output/.gitkeep
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+# os / editors
+.DS_Store
+.idea/
+.vscode/
