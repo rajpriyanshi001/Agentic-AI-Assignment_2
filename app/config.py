@@ -23,7 +23,7 @@ class Settings:
     LLM_API_KEY: str = os.getenv("LLM_API_KEY", "")
     LLM_MODEL: str = os.getenv("LLM_MODEL", "gemini-2.5-flash")
     LLM_BASE_URL: str = os.getenv("LLM_BASE_URL", "")  # optional override
-    LLM_TIMEOUT: float = float(os.getenv("LLM_TIMEOUT", "90"))
+    LLM_TIMEOUT: float = float(os.getenv("LLM_TIMEOUT", "150"))
 
     # ---- RAG ----
     CHUNK_SIZE_WORDS: int = int(os.getenv("CHUNK_SIZE_WORDS", "120"))

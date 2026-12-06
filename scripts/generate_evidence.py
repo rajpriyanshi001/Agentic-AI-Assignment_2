@@ -20,16 +20,23 @@ EV = ROOT / "evidence"
 TEACHER = "Priyanshi Raj (acting as teacher)"
 
 
-def wait(c, base, rid, status, version=None, timeout=900):
-    t0 = time.time()
+TIMEOUT = 2400  # seconds; free-tier LLMs can be slow
+
+
+def wait(c, base, rid, status, version=None, timeout=None):
+    timeout = timeout or TIMEOUT
+    t0, last = time.time(), None
     while time.time() - t0 < timeout:
         r = c.get(f"{base}/api/runs/{rid}").json()
         if r["status"] == "failed":
             sys.exit(f"run failed: {r['errors'][-1]['error']}")
         if r["status"] in status and (version is None or r["version"] == version):
             return r
-        time.sleep(2)
-    sys.exit(f"timeout waiting for {status}")
+        if r["status"] != last:  # show progress
+            last = r["status"]
+            print(f"  [{int(time.time() - t0):>4}s] {rid} v{r['version']}: {last}")
+        time.sleep(3)
+    sys.exit(f"timeout waiting for {status}. Re-run later with:  --resume {rid}")
 
 
 def main():
@@ -38,14 +45,22 @@ def main():
     ap.add_argument("--via", choices=["n8n", "direct"], default="n8n")
     ap.add_argument("--topic", default="photosynthesis")
     ap.add_argument("--n", type=int, default=6)
+    ap.add_argument("--resume", help="continue an existing run id instead of starting a new one")
+    ap.add_argument("--timeout", type=int, default=2400, help="max seconds to wait for each stage")
     a = ap.parse_args()
+    global TIMEOUT
+    TIMEOUT = a.timeout
     EV.mkdir(exist_ok=True)
     c = httpx.Client(timeout=120)
     health = c.get(f"{a.backend}/api/health").json()
     print("health:", json.dumps(health)[:300])
 
     params = {"topic": a.topic, "num_questions": a.n, "inject_unsupported": True, "docs": []}
-    if a.via == "n8n":
+    if a.resume:
+        rid = a.resume
+        r0 = c.get(f"{a.backend}/api/runs/{rid}").json()
+        start_info = {"resumed_run": rid, "initiated_by": r0.get("initiated_by")}
+    elif a.via == "n8n":
         res = c.post(f"{a.backend}/api/start", json=params)
         res.raise_for_status()
         start_info = res.json()
@@ -75,6 +90,12 @@ def main():
     write_conflicts(final)
     write_approval(final, start_info, q1_before, q1_after, feedback)
     write_trace(final)
+    stored = ROOT / "n8n" / "approved_output" / f"{rid}-v{final['version']}.json"
+    if stored.exists():  # the file n8n wrote (docker-compose maps it to ./n8n/approved_output)
+        (EV / "n8n_stored_pack.json").write_text(stored.read_text(encoding="utf-8"), encoding="utf-8")
+        print("copied n8n stored file:", stored.name)
+    else:
+        print("NOTE: n8n stored file not found at", stored)
     print("evidence written to", EV)
 
 

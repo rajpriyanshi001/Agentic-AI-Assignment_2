@@ -93,7 +93,10 @@ class QuizCreator(Agent):
             out = llm.chat_json(
                 REVISE_SYSTEM + ("\nThe objection comes from the TEACHER, who has final authority: you MUST revise." if must_revise else ""),
                 f"YOUR QUESTION:\n{json.dumps(_strip_q(q), ensure_ascii=False)}\n\nOBJECTION:\n{objection}\n\n"
-                f"EVIDENCE FROM THE COURSE MATERIAL:\n{format_context(evidence)}\n\n{REVISE_SCHEMA}",
+                + ("OTHER QUESTIONS ALREADY IN THE QUIZ - if you revise, ask about something DIFFERENT from all of these:\n"
+                   + "\n".join(f"- {s}" for s in sorted(used_stems or []) if s != q.get("question")) + "\n\n"
+                   if used_stems else "")
+                + f"EVIDENCE FROM THE COURSE MATERIAL:\n{format_context(evidence)}\n\n{REVISE_SCHEMA}",
                 temperature=0.3,
             )
             action = "revise" if must_revise else out.get("action", "revise")

@@ -165,9 +165,9 @@ Check: <http://localhost:8001/.well-known/agent-card.json> shows the Agent Card.
 ### Step 4 — start the backend + teacher UI (Terminal 2)
 ```bash
 source .venv/bin/activate
-uvicorn app.main:app --port 8000
+uvicorn app.main:app --host 0.0.0.0 --port 8000
 ```
-Open <http://localhost:8000>. The header should show your LLM, "A2A specialist: online" and the indexed chunks
+(`--host 0.0.0.0` lets n8n inside Docker reach the backend.) Open <http://localhost:8000>. The header should show your LLM, "A2A specialist: online" and the indexed chunks
 (the 3 sample documents are loaded automatically on first start).
 
 ### Step 5 — start n8n and import the workflow (Terminal 3)

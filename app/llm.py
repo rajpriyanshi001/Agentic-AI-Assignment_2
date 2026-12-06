@@ -13,6 +13,7 @@ from __future__ import annotations
 import json
 import logging
 import re
+import time
 
 import httpx
 
@@ -78,18 +79,28 @@ def chat_json(system: str, user: str, temperature: float = 0.2) -> dict | list:
         "response_format": {"type": "json_object"},
     }
     last_err: Exception | None = None
-    for attempt in range(3):
+    for attempt in range(5):
         try:
             with httpx.Client(timeout=settings.LLM_TIMEOUT) as client:
                 r = client.post(f"{base}/chat/completions", headers=headers, json=body)
-                if r.status_code == 400 and "response_format" in body:
-                    body.pop("response_format")  # some providers do not support it
-                    continue
-                if r.status_code == 429:
-                    raise LLMUnavailable("rate limited (429) - wait a minute or use a smaller run")
-                r.raise_for_status()
-                content = r.json()["choices"][0]["message"]["content"]
-                return _extract_json(content)
+            if r.status_code == 400 and "response_format" in body:
+                body.pop("response_format")  # some providers do not support it
+                continue
+            if r.status_code == 429 and "PerDay" in r.text:  # daily free quota used up: waiting will not help
+                raise LLMUnavailable(f"DAILY quota used up for model '{settings.LLM_MODEL}' - "
+                                     "switch LLM_MODEL in .env (e.g. a '-lite' model) and restart. "
+                                     f"Details: {r.text[:200]}")
+            if r.status_code in (429, 503):  # per-minute rate limit / busy -> wait and retry
+                wait = float(r.headers.get("retry-after") or 0) or 15 * (attempt + 1)
+                log.warning("LLM rate limited (%s); waiting %.0fs", r.status_code, wait)
+                time.sleep(min(wait, 60))
+                last_err = RuntimeError(f"HTTP {r.status_code}: {r.text[:300]}")
+                continue
+            if r.status_code >= 400:  # show the provider's real error message
+                raise LLMUnavailable(f"HTTP {r.status_code} from {settings.LLM_PROVIDER} "
+                                     f"(model '{settings.LLM_MODEL}'): {r.text[:400]}")
+            content = r.json()["choices"][0]["message"]["content"]
+            return _extract_json(content)
         except LLMUnavailable:
             raise
         except Exception as exc:  # network / parse error -> retry

@@ -1,112 +1,195 @@
-From: study-assistant@example.com
-To: teacher.demo@example.com
-Subject: [Approved] Study pack: Study notes: photosynthesis (v2)
-Message-ID: <128f4d2e-023d-31d0-4570-10988fabf135@example.com>
+Delivered-To: satyamrajktr@gmail.com
+Received: by 2002:a02:cadd:0:b0:620:1bb1:9c3d with SMTP id f29csp3608416jap;
+        Sat, 5 Dec 2026 23:57:06 -0800 (PST)
+X-Received: by 2002:a05:693c:8311:b0:36a:1709:458 with SMTP id 5a478bee46e88-387521653b8mr6916885eec.27.1796543826543;
+        Sat, 05 Dec 2026 23:57:06 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1796543826; cv=none;
+        d=google.com; s=arc-20260327;
+        b=VyzsPouWRJ7r1l4d3O5l9wzRLkrUb/Y/f1pG2LFMcVc4b16ce0cI9zKmIeD07W/zqw
+         Uq7VeQ1z72ObUE4gwwC3/lv+jWHqwBAYCB6WW3lR43i90v/To1eUgCiXb8saPN1dhk8N
+         PFV5SisXZWA6RqX0zTFzta0+bf/skrVNH9FtvK/soJzn8zYPjKWrnB/AGyKsC7cDrdVa
+         QJBRSQaGmpLbjqhLe9GqJkWYuEGGPLSminwE0xI4HosZujkXe7dELOH1PTUsP82maMQN
+         6AimY7sR45mNw93vH0OZn6Zk+WKnrP3nKSS9CocEQ7cVEqVxJBrbgw/RqVuEMfoWyKqa
+         wKQg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=mime-version:date:content-transfer-encoding:message-id:subject:to
+         :from:dkim-signature;
+        bh=O/vlURsCpU1k0zx/LSZlc+LabbgPRXQzuP6RV10a93U=;
+        fh=hfPwG0mZ5Hcf7Cc/zZXbKdTTjbFn0ODnhV5kqz+jQ+w=;
+        b=WmKJMHHpFq++Qu1eV+wJhJxYtX3BZgS8xf+h1Gh+WFJJIQ9MTC16Qwxz+M/3Z9Xptx
+         YPK/W5WCaNVqSrgOSxIszrF7+iLdfpIuukcAT+SEj749fVjCU30G1+ExleDTvhrgWNhD
+         Gr7XTnoiuaWzH/SqyUNHro4HTrArcExkJU4x+3PqrXPRxMHq/74gkjgwiMM33dtsi9XQ
+         3yJ3jLALI+7N2f3UePES672yWyzQOwkAC+8kO8QASAlx1HVy5mQ9LRG86d0JuapXTzsM
+         htcXgARgIwrya6ONe+WobKkNkteILxAyAevgBqFPzzLtZsY97epUD4TqX0C7O05Ir4uu
+         VeFg==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20260707 header.b=Eb9dXpTh;
+       spf=pass (google.com: domain of rajpriyanshi001@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=rajpriyanshi001@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <rajpriyanshi001@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id 5a478bee46e88-387521c767fsor5855977eec.21.2026.12.05.23.57.06
+        for <satyamrajktr@gmail.com>
+        (Google Transport Security);
+        Sat, 05 Dec 2026 23:57:06 -0800 (PST)
+Received-SPF: pass (google.com: domain of rajpriyanshi001@gmail.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20260707 header.b=Eb9dXpTh;
+       spf=pass (google.com: domain of rajpriyanshi001@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=rajpriyanshi001@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20260707; t=1796543826; x=1797148626; dara=google.com;
+        h=content-type:mime-version:date:content-transfer-encoding:message-id
+         :subject:to:from:from:to:cc:subject:date:message-id:reply-to
+         :content-type;
+        bh=O/vlURsCpU1k0zx/LSZlc+LabbgPRXQzuP6RV10a93U=;
+        b=Eb9dXpThJpr5AH1PpPr7gRBv28f8VA4zx3cgbY4jpcc97g32D37hSyF/12XvIqQ6hx
+         UvgeiHvBY3J69XIkI+n/fYNvZBAfTKD7HqSjPfEnyqcpZilbDTpCAjwvLRDDyIWUfQ1m
+         oyK/O7JjS3ewLH/YZmwFWWTqb0LExhWbvuMjJPOVdra/coxGPDyHj8rBcFO3KFncE3Fm
+         scQ4hW4jWKm+oF/p2si3I4tQ6kxx/vrHjftMqr5ZBLVBtByAUoX8dWaV9/naH1fNAhUr
+         RmazIHFnw3SuosmNexbygwlJbPWxkNOzKm5Io7iNibmv1X/F2gzaexWdabD79J16Iv/V
+         JrlQ==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1796543826; x=1797148626;
+        h=content-type:mime-version:date:content-transfer-encoding:message-id
+         :subject:to:from:x-gm-gg:x-gm-message-state:from:to:cc:subject:date
+         :message-id:reply-to:content-type;
+        bh=O/vlURsCpU1k0zx/LSZlc+LabbgPRXQzuP6RV10a93U=;
+        b=WXMemsCWqfhCoQPvfzugscybZwjfT/tWINhbyoiCMSgUI0fkg1jatlIOES9RcK1Dl3
+         SP0N+/9UQQR6qqONsuEn1t1puWeRW/tglEanOX1M81Icw/8uPvD2fDPpCg3JNhaDe9bx
+         O4IXAHmB9Pm8zLW5fKsS7jycKo0M18Q6WmnvRkOlmgGSKa+YlVTjTDR9LU4ePvLEuhyf
+         addC+3TymDfIsh3Ouy1SCJxLGd1IZfjcW8IJJyzZLqKqI153eq5yhw7IYmNfNzEh5r0Z
+         m/fj9XJVc0jraFa6oqRMUtRfiWFQrrYSxY+axpBBomB+GsGkEecDu/Z+395aKrD958qP
+         IKUg==
+X-Gm-Message-State: AB4q+uGVUchcB6Z3Ph0gNoMbeIQgBx/GgBnwFnBEqmfSywd47+agecW1
+	F65YOQpTAYhZrqo55BMWQV0P9fj9yvVFztieyfH2oO70iAb6USsug7pzISG8iQ==
+X-Gm-Gg: AZFdTZeKpwZdQKr2CPUTK3VP7ujOIm9nWi+bo6xlDHUCOEL78gVjIPqe9sz8jaeia1B
+	1bqIykprFOuMIhAcnUObBZ8v6U2EmtXisGiF4n25AfC4cQiRkAOlV10BpH8k3qycsJ2QRKGgmbj
+	MAsucFHI9Ln4btnDz8QKWV9j1a9qIE4T9RoquaRcwyQNpOJsj5+ntUIwBXf63nqDFP2weiLlF9K
+	GcreS3hf7Mhw3CkUOqbtI9A2jvtSPgSKLK2/Vx/Ekqd21dbA2/m+v5nUWwtkbOO2EsDfNPlvu26
+	NchJO0k7CIfuM6l1SjjuIS+lAsJvZzm4uWD0ooM2eZ6m4O5TfFE8OTEVwekPxWQx/lNmCGRdfBb
+	Y21NOVHHfLIyXRKJdqDMwqfICPr2UUC+wM9PbXjFWO/bT3zBqZ6gGHwqCe+cXoJrQRcHpvRkrsf
+	+anpioghHXtHGswT3G8cbQBziBnudmZPKMPbUzwsTNdWiZIiTv/819TELldhQ8i72bfTp4BHJFU
+	wwO8079RvvB+znUy9BCxkNyXV7PHtm0uMHryxTlAUDbXwfgqeSs88Yk4NPEWyL1IFWzXzrcTEJi
+	TDxPk5ptAPsuKCeD7xr1m3KfUmYyxMmDfZ+vSQddxTs0TRkspm6MnJJf7/QY56WTXyIaQdDs
+X-Received: by 2002:a05:693c:885a:b0:385:b8f4:756a with SMTP id 5a478bee46e88-387520dbf61mr7140339eec.12.1796543825694;
+        Sat, 05 Dec 2026 23:57:05 -0800 (PST)
+Return-Path: <rajpriyanshi001@gmail.com>
+Received: from [127.0.0.1] ([38.254.185.206])
+        by smtp.gmail.com with ESMTPSA id 5a478bee46e88-3875207a50fsm28200052eec.1.2026.12.05.23.57.04
+        for <satyamrajktr@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Sat, 05 Dec 2026 23:57:05 -0800 (PST)
+From: rajpriyanshi001@gmail.com
+To: satyamrajktr@gmail.com
+Subject: [Approved] Study pack: Photosynthesis Study Notes (v2)
+Message-ID: <bd81f63e-4ccd-d7e3-f4f1-ec961be960da@gmail.com>
 Content-Transfer-Encoding: quoted-printable
-Date: Sat, 05 Dec 2026 21:23:20 +0000
+Date: Sun, 06 Dec 2026 07:57:03 +0000
 MIME-Version: 1.0
 Content-Type: text/html; charset=utf-8
 
 
-					<h2>Approved study pack: Study notes: photosynthesis</h2><p>Approved =
-by <b>Priyanshi Raj (acting as teacher)</b> at 2026-12-05T21:23:20+00:00 =
-(run run-3fe748f4, v2).</p><p>Notes built from 7 retrieved passages of =
-photosynthesis.md.</p><h3>Study notes</h3><h4>Unit 3: Photosynthesis =
-(Biology, Class Notes). (photosynthesis.md)</h4><ul><li>Photosynthesis is =
-the process by which green plants, algae and some bacteria use light energy=
- to make glucose from carbon dioxide and water. <small>[photosynthesis.=
-md#c0]</small></li><li>The chloroplast is the organelle in plant cells =
-where photosynthesis takes place. <small>[photosynthesis.=
-md#c0]</small></li><li>Photosynthesis is the main way energy from the Sun =
-enters food chains on Earth. <small>[photosynthesis.=
-md#c0]</small></li></ul><h4>Chloroplasts are found mostly in the mesophyll =
-cells of leaves. (photosynthesis.md)</h4><ul><li>Chlorophyll is the green =
-pigment that absorbs light energy for photosynthesis. =
-<small>[photosynthesis.md#c1]</small></li><li>Chlorophyll absorbs mainly =
-red and blue light and reflects green light, which is why leaves look green=
-. <small>[photosynthesis.md#c1]</small></li><li>Carotenoids are accessory =
-pigments that absorb blue-green light and protect chlorophyll from damage =
-by strong light. <small>[photosynthesis.md#c1]</small></li></ul><h4>Stomata=
- are tiny pores on the surface of leaves that let carbon... (photosynthesis=
-.md)</h4><ul><li>In this stage, light energy splits water molecules. =
-<small>[photosynthesis.md#c2]</small></li><li>Photolysis is the splitting =
-of water using light energy, and it releases oxygen, protons and electrons.=
- <small>[photosynthesis.md#c2]</small></li><li>Stomata are tiny pores on =
-the surface of leaves that let carbon dioxide enter and oxygen leave. =
-<small>[photosynthesis.md#c2]</small></li></ul><h4>The electrons move along=
- an electron transport chain, and their... (photosynthesis.=
-md)</h4><ul><li>The Calvin cycle is the second stage of photosynthesis and =
-it takes place in the stroma. <small>[photosynthesis.=
-md#c3]</small></li><li>All of the oxygen given off by plants comes from the=
- water that is split in photolysis, not from carbon dioxide. =
-<small>[photosynthesis.md#c3]</small></li><li>NADPH is a carrier molecule =
-that brings high-energy electrons to the Calvin cycle. =
-<small>[photosynthesis.md#c3]</small></li></ul><h4>Calvin cycle is the =
-second stage of photosynthesis and it takes... (photosynthesis.=
-md)</h4><ul><li>Calvin cycle is the second stage of photosynthesis and it =
-takes place in the stroma. <small>[photosynthesis.md#c4]</small></li><li>Ru=
-BisCO is the enzyme that fixes carbon dioxide in the Calvin cycle. =
-<small>[photosynthesis.md#c4]</small></li><li>It does not need light =
-directly, but it uses the ATP and NADPH made in the light-dependent =
-reactions. <small>[photosynthesis.md#c4]</small></li></ul><h4>A limiting =
-factor is the factor that is in shortest supply and... (photosynthesis.=
-md)</h4><ul><li>The three main limiting factors are light intensity, carbon=
- dioxide concentration and temperature. <small>[photosynthesis.=
-md#c5]</small></li><li>When light intensity increases, the rate of =
-photosynthesis rises until another factor becomes limiting. =
-<small>[photosynthesis.md#c5]</small></li><li>Photosynthesis produces the =
-oxygen that most living organisms need for aerobic respiration. =
-<small>[photosynthesis.md#c5]</small></li></ul><h4>It also removes carbon =
-dioxide from the atmosphere, which helps to... (photosynthesis.=
-md)</h4><ul><li>Farmers in greenhouses raise carbon dioxide levels and use =
-artificial lighting to increase crop yield, because they are removing =
-limiting factors. <small>[photosynthesis.md#c6]</small></li><li>Cellular =
-respiration is the opposite process: it breaks down glucose to release =
-energy, uses oxygen and gives off carbon dioxide and water. =
-<small>[photosynthesis.md#c6]</small></li><li>It also removes carbon =
-dioxide from the atmosphere, which helps to regulate the climate. =
-<small>[photosynthesis.md#c6]</small></li></ul><h3>Quiz</h3><h4>Q1. Which =
-of the following best describes Chloroplast?</h4><ol type=3D'A'><li>the =
-energy-carrying molecule of the cell</li><li>the opposite process: it =
-breaks down glucose to release energy, uses oxygen and gives off carbon =
-dioxide and...</li><li>the factor that is in shortest supply and therefore =
-controls the rate of photosynthesis</li><li style=3D"font-weight:bold">the =
-organelle in plant cells where photosynthesis takes =
-place</li></ol><p><i>easy | remember | sources: photosynthesis.=
-md#c0</i></p><h4>Q2. Which of the following best describes Limiting factor?=
-</h4><ol type=3D'A'><li>the organelle in plant cells where photosynthesis =
-takes place</li><li>the second stage of photosynthesis and it takes place =
-in the stroma</li><li style=3D"font-weight:bold">the factor that is in =
-shortest supply and therefore controls the rate of photosynthesis</li><li>t=
-he process by which green plants, algae and some bacteria use light energy =
-to make glucose from carbon...</li></ol><p><i>easy | remember | sources: =
-photosynthesis.md#c5</i></p><h4>Q3. Which of the following best describes =
-Cellular respiration?</h4><ol type=3D'A'><li>a flattened membrane sac =
-inside the chloroplast where the light-dependent reactions =
-occur</li><li>the energy-carrying molecule of the cell</li><li =
-style=3D"font-weight:bold">the opposite process: it breaks down glucose to =
-release energy, uses oxygen and gives off carbon dioxide and...</li><li>the=
- second stage of photosynthesis and it takes place in the =
-stroma</li></ol><p><i>easy | remember | sources: photosynthesis.=
-md#c6</i></p><h4>Q4. Fill in the blank: Temperature affects the rate =
-because the _____ is controlled by enzymes.</h4><ol type=3D'A'><li =
-style=3D"font-weight:bold">Calvin cycle</li><li>Cellular =
-respiration</li><li>Photolysis</li><li>Limiting factor</li></ol><p><i>mediu=
-m | understand | sources: photosynthesis.md#c5</i></p><h4>Q5. Fill in the =
-blank: A _____ is a flattened membrane sac inside the chloroplast where the=
- light-dependent reactions occur.</h4><ol type=3D'A'><li>Calvin =
-cycle</li><li>Cellular respiration</li><li style=3D"font-weight:bold">Thyla=
-koid</li><li>ATP</li></ol><p><i>easy | remember | sources: photosynthesis.=
-md#c1</i></p><h4>Q6. Fill in the blank: When _____ close on hot days to =
-save water, less carbon dioxide can enter the leaf.</h4><ol =
-type=3D'A'><li>Photolysis</li><li>Light-dependent reactions</li><li>Photosy=
-nthesis</li><li style=3D"font-weight:bold">Stomata</li></ol><p><i>easy | =
-remember | sources: photosynthesis.md#c2</i></p><h4>Q7. Fill in the blank: =
-Calvin cycle is the second stage of photosynthesis and it takes place in =
-the _____.</h4><ol type=3D'A'><li>Photolysis</li><li>Calvin =
-cycle</li><li>ATP</li><li style=3D"font-weight:bold">Stroma</li></ol><p><i>=
-easy | remember | sources: photosynthesis.md#c4</i></p><p>Conflicts =
-resolved by the agent team: 4. Questions removed as unsupported: 0.</p><p =
+					<h2>Approved study pack: Photosynthesis Study Notes</h2><p>Approved =
+by <b>Priyanshi Raj (acting as teacher)</b> at 2026-12-06T07:57:03+00:00 =
+(run run-626ef331, v2).</p><p>Photosynthesis is the process used by green =
+plants, algae, and some bacteria to convert light energy, carbon dioxide, =
+and water into glucose and oxygen. It occurs in chloroplasts and consists =
+of two main stages: the light-dependent reactions and the Calvin cycle. The=
+ process is essential for life on Earth as it produces oxygen, provides =
+energy for food chains, and helps regulate the climate.</p><h3>Study =
+notes</h3><h4>Overview of Photosynthesis</h4><ul><li>Photosynthesis uses =
+light energy to convert carbon dioxide and water into glucose and oxygen =
+[photosynthesis.md#c0]. <small>[photosynthesis.md#c6]</small></li><li>The =
+overall balanced equation is 6CO2 + 6H2O + light energy -&gt; C6H12O6 + 6O2=
+ [photosynthesis.md#c0]. <small>[photosynthesis.md#c0]</small></li><li>It =
+is the main way energy from the Sun enters food chains on Earth =
+[photosynthesis.md#c0]. <small>[photosynthesis.md#c0]</small></li></ul><h4>=
+Chloroplast Structure and Pigments</h4><ul><li>Chloroplasts are mostly =
+found in the mesophyll cells of leaves and have two membranes =
+[photosynthesis.md#c0, photosynthesis.md#c1]. <small>[photosynthesis.=
+md#c0]</small></li><li>Stacks of flattened membrane sacs called thylakoids =
+form a granum, where light-dependent reactions happen [photosynthesis.=
+md#c1]. <small>[photosynthesis.md#c1]</small></li><li>The stroma is the =
+fluid surrounding the thylakoids where the Calvin cycle occurs =
+[photosynthesis.md#c1]. <small>[photosynthesis.md#c1]</small></li><li>Chlor=
+ophyll absorbs red and blue light while reflecting green light, making =
+leaves appear green [photosynthesis.md#c1]. <small>[photosynthesis.=
+md#c1]</small></li><li>Carotenoids absorb blue-green light and protect =
+chlorophyll from damage by strong light [photosynthesis.md#c1]. =
+<small>[photosynthesis.md#c1]</small></li><li>Stomata are tiny pores on =
+leaves that let carbon dioxide enter and oxygen leave, regulated by guard =
+cells [photosynthesis.md#c2]. <small>[photosynthesis.=
+md#c2]</small></li></ul><h4>Light-Dependent Reactions</h4><ul><li>Light-dep=
+endent reactions take place in the thylakoid membranes as the first stage =
+of photosynthesis [photosynthesis.md#c2]. <small>[photosynthesis.=
+md#c2]</small></li><li>Photolysis splits water using light energy to =
+release oxygen, protons, and electrons [photosynthesis.md#c3]. =
+<small>[photosynthesis.md#c3]</small></li><li>All oxygen given off by =
+plants comes from split water molecules during photolysis, not from carbon =
+dioxide [photosynthesis.md#c3]. <small>[photosynthesis.=
+md#c3]</small></li><li>Electrons move along an electron transport chain to =
+make ATP and NADPH [photosynthesis.md#c3]. <small>[photosynthesis.=
+md#c3]</small></li></ul><h4>The Calvin Cycle (Light-Independent =
+Reactions)</h4><ul><li>The Calvin cycle takes place in the stroma and uses =
+ATP and NADPH made in the light-dependent reactions [photosynthesis.md#c3, =
+photosynthesis.md#c4]. <small>[photosynthesis.md#c4]</small></li><li>Carbon=
+ fixation occurs when the enzyme RuBisCO joins carbon dioxide to a =
+five-carbon sugar called RuBP [photosynthesis.md#c4]. =
+<small>[photosynthesis.md#c4]</small></li><li>The cycle produces a =
+three-carbon sugar called G3P, which builds glucose, sucrose, and starch =
+[photosynthesis.md#c4]. <small>[photosynthesis.md#c4]</small></li><li>The =
+cycle must turn six times to make one molecule of glucose [photosynthesis.=
+md#c5]. <small>[photosynthesis.md#c4]</small></li></ul><h4>Limiting Factors=
+ and Importance</h4><ul><li>The three main limiting factors controlling the=
+ rate of photosynthesis are light intensity, carbon dioxide concentration, =
+and temperature [photosynthesis.md#c5]. <small>[photosynthesis.=
+md#c5]</small></li><li>High temperatures can cause enzymes like RuBisCO to =
+lose their shape, causing the rate of photosynthesis to fall sharply =
+[photosynthesis.md#c5]. <small>[photosynthesis.md#c5]</small></li><li>Photo=
+synthesis produces oxygen needed for aerobic respiration and removes carbon=
+ dioxide to help regulate the climate [photosynthesis.md#c6]. =
+<small>[photosynthesis.md#c6]</small></li><li>Cellular respiration is the =
+opposite process, breaking down glucose to release energy while using =
+oxygen and giving off carbon dioxide and water [photosynthesis.md#c6]. =
+<small>[photosynthesis.md#c6]</small></li><li>Greenhouse farmers increase =
+crop yields by raising carbon dioxide levels and using artificial lighting =
+to remove limiting factors [photosynthesis.md#c6]. <small>[photosynthesis.=
+md#c6]</small></li></ul><h3>Quiz</h3><h4>Q1. Where does the Calvin cycle =
+take place inside the chloroplast?</h4><ol type=3D'A'><li =
+style=3D"font-weight:bold">In the stroma</li><li>In the thylakoid =
+membrane</li><li>In the granum</li><li>In the outer =
+membrane</li></ol><p><i>medium | understand | sources: photosynthesis.=
+md#c1</i></p><h4>Q2. What is the primary role of photolysis during the =
+light-dependent reactions?</h4><ol type=3D'A'><li>To fix carbon dioxide =
+into RuBP</li><li style=3D"font-weight:bold">To split water molecules using=
+ light energy</li><li>To produce glucose directly from sunlight</li><li>To =
+absorb green light and reflect red light</li></ol><p><i>medium | understand=
+ | sources: photosynthesis.md#c3</i></p><h4>Q3. How many times must the =
+Calvin cycle turn to produce one molecule of glucose?</h4><ol =
+type=3D'A'><li>1 time</li><li>2 times</li><li>4 times</li><li =
+style=3D"font-weight:bold">6 times</li></ol><p><i>hard | apply | sources: =
+photosynthesis.md#c5</i></p><h4>Q4. What happens to the rate of =
+photosynthesis when temperatures become too high?</h4><ol type=3D'A'><li>It=
+ increases steadily because enzymes work faster</li><li>It remains =
+completely constant</li><li style=3D"font-weight:bold">It falls sharply =
+because enzymes like RuBisCO lose their shape</li><li>It stops completely =
+only due to a lack of water</li></ol><p><i>medium | understand | sources: =
+photosynthesis.md#c5</i></p><h4>Q5. What is the name of the enzyme that =
+fixes carbon dioxide in the Calvin cycle?</h4><ol type=3D'A'><li>Chlorophyl=
+l</li><li style=3D"font-weight:bold">RuBisCO</li><li>Carotenoid</li><li>ATP=
+ synthase</li></ol><p><i>easy | remember | sources: photosynthesis.=
+md#c4</i></p><h4>Q6. What is the primary function of carotenoids in plant =
+leaves?</h4><ol type=3D'A'><li>To absorb green light and reflect blue =
+light</li><li style=3D"font-weight:bold">To act as accessory pigments that =
+absorb blue-green light and protect chlorophyll from damage</li><li>To fix =
+carbon dioxide directly in the Calvin cycle</li><li>To serve as the main =
+pigment that absorbs red and blue light</li></ol><p><i>easy | remember | =
+sources: photosynthesis.md#c1</i></p><p>Conflicts resolved by the agent =
+team: 5. Questions removed as unsupported: 0.</p><p =
 style=3D'color:#888'>Generated by the multi-agent Study Material &amp; Quiz=
  Generator - Priyanshi Raj</p>
 					<br>
@@ -115,6 +198,6 @@ style=3D'color:#888'>Generated by the multi-agent Study Material &amp; Quiz=
 					<br>
 					<em>This email was sent automatically with <a href=3D"https://n8n.io/?=
 utm_source=3Dn8n-internal&utm_medium=3Dpowered_by&utm_campaign=3Dn8n-nodes-=
-base.emailSend_f3b98afddeecf35c24c5d76f60ff98154f46815848886177e1e6893be3d0=
-cce3" target=3D"_blank">n8n</a></em>
+base.emailSend_91d4626ac0dba62fcb6bb708026391c3482a6f921e855b0a8b6539975c3e=
+6fbc" target=3D"_blank">n8n</a></em>
 				=09
